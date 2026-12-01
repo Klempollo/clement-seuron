@@ -4,23 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Clément Seuron</title>
-<meta name="description" content="Clément Seuron — Fondateur de Spote et Tech Recruiter. 50 recrutements tech et produit, du développeur au C-level, chez TF1, Dior, Sanofi, BNP, Accor…">
+<meta name="description" content="Clément Seuron — Fondateur de Spote et Tech Recruiter. 54 recrutements tech et produit, du développeur au C-level, chez TF1, Dior, Sanofi, BNP, Accor…">
 <meta name="theme-color" content="#FAF8F3">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Clément Seuron — Fondateur de Spote · Tech Recruiter">
-<meta property="og:description" content="Mettre les bonnes personnes au bon endroit. 50 recrutements tech et produit, une app en ligne sur iOS, Android et web.">
+<meta property="og:description" content="Mettre les bonnes personnes au bon endroit. 54 recrutements tech et produit, une app en ligne sur iOS, Android et web.">
 <meta property="og:image" content="https://klempollo.github.io/clement-seuron/assets/clement.jpg">
 <meta property="og:url" content="https://klempollo.github.io/clement-seuron/">
 <link rel="canonical" href="https://klempollo.github.io/clement-seuron/">
 <link rel="icon" href="assets/spote.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
   --desk:#E9E5DC; --paper:#FAF8F3; --side:#F1EDE4; --ink:#14101F; --ink2:#3A3448; --mute:#6E6880; --line:#DDD7CA;
   --spote:#FF5722; --upfast:#2563EB; --nexts:#0E9F6E;
-  --f:'Bricolage Grotesque',system-ui,-apple-system,sans-serif;
+  --f:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --desk:#07050D; --paper:#14101F; --side:#1B1629; --ink:#F4F1FA; --ink2:#D3CDE2; --mute:#9A93AE; --line:#2E2742; --upfast:#60A5FA; --nexts:#34D399;
@@ -30,7 +30,7 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
-body{background:var(--desk);color:var(--ink);font-family:var(--f);font-size:13.5px;line-height:1.5;font-variation-settings:"opsz" 14;padding:32px 16px 48px;transition:background .3s,color .3s}
+body{background:var(--desk);color:var(--ink);font-family:var(--f);font-size:13.5px;line-height:1.5;padding:32px 16px 48px;transition:background .3s,color .3s}
 a{color:inherit;text-decoration:none}
 ::selection{background:var(--spote);color:#fff}
 
@@ -41,15 +41,15 @@ a{color:inherit;text-decoration:none}
 .sheet{max-width:880px;margin:0 auto;background:var(--paper);border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.06),0 24px 60px rgba(20,16,31,.14);display:grid;grid-template-columns:270px 1fr;overflow:hidden}
 
 aside{background:var(--side);padding:30px 24px;display:flex;flex-direction:column;gap:22px;border-right:1px solid var(--line)}
-.photo{width:100%;aspect-ratio:1/1;border-radius:18px;overflow:hidden;position:relative;box-shadow:0 0 0 4px var(--paper),0 0 0 5px var(--line)}
+.photo{width:128px;flex:none;aspect-ratio:1/1;border-radius:22px;overflow:hidden;position:relative;box-shadow:0 0 0 4px var(--paper),0 0 0 5px var(--line)}
 .photo img{width:100%;height:100%;object-fit:cover;display:block}
-.h{font-weight:700;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:9px;font-variation-settings:"wdth" 90}
+.h{font-weight:700;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:9px}
 .contact a{display:flex;align-items:center;gap:9px;padding:4px 0;font-weight:500;word-break:break-all;transition:color .15s}
 .contact a[href]:hover{color:var(--spote)}
 .contact svg{width:15px;height:15px;flex:none;color:var(--mute)}
 .nums{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .num{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 11px}
-.num b{display:block;font-weight:800;font-size:24px;line-height:1;letter-spacing:-.02em;font-variation-settings:"opsz" 96,"wdth" 85;white-space:nowrap}
+.num b{display:block;font-weight:800;font-size:24px;line-height:1;letter-spacing:-.02em;white-space:nowrap}
 .num span{display:block;font-size:11px;color:var(--mute);line-height:1.3;margin-top:4px}
 button.num{font:inherit;color:inherit;text-align:left;cursor:pointer;transition:border-color .15s}
 button.num:hover{border-color:var(--upfast)}
@@ -65,14 +65,17 @@ button.num span u{color:var(--upfast);text-decoration:none;font-weight:600}
 .edu span{font-size:11.5px;color:var(--mute)}
 
 main{padding:34px 36px 30px}
-.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
-h1{font-weight:800;font-size:52px;line-height:.9;letter-spacing:-.035em;font-variation-settings:"opsz" 96,"wdth" 80}
+.top{display:flex;align-items:center;gap:22px}
+.id{min-width:0}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.pills span{font-size:12px;font-weight:600;padding:5px 11px;border-radius:999px;border:1px solid color-mix(in srgb,var(--c) 40%,var(--line));color:var(--c);background:color-mix(in srgb,var(--c) 7%,var(--paper))}
+h1{font-weight:800;font-size:40px;line-height:1.02;letter-spacing:-.03em}
 h1 span{color:var(--spote)}
-.now{display:inline-flex;align-items:center;gap:7px;font-size:11.5px;font-weight:600;padding:5px 10px;border-radius:999px;border:1px solid var(--line);white-space:nowrap;margin-top:6px}
+.now{display:inline-flex;align-items:center;gap:7px;font-size:11.5px;font-weight:600;padding:4px 10px;border-radius:999px;border:1px solid var(--line);white-space:nowrap;margin-bottom:8px}
 .now i{width:7px;height:7px;border-radius:50%;background:var(--nexts);animation:p 2s infinite}
 @keyframes p{50%{opacity:.35}}
-.title{font-size:17px;font-weight:600;margin-top:12px;color:var(--ink2);font-variation-settings:"opsz" 24}
-.pitch{margin-top:10px;font-size:14px;color:var(--ink2);max-width:560px}
+.title{font-size:15px;font-weight:600;margin-top:6px;color:var(--ink2);line-height:1.35}
+.pitch{margin-top:16px;font-size:14px;color:var(--ink2);max-width:560px}
 .pitch b{color:var(--ink)}
 .sec{margin-top:24px}
 .sec>.h{display:flex;align-items:center;gap:10px}
@@ -85,7 +88,7 @@ h1 span{color:var(--spote)}
 .logo.up img{object-fit:contain}
 .logo.ns{background:linear-gradient(140deg,#0E9F6E,#0B6E8C);color:#fff;font-weight:800;font-size:18px;letter-spacing:-.04em;border:0}
 .jh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
-.jh h3{font-weight:800;font-size:19px;letter-spacing:-.015em;font-variation-settings:"opsz" 48}
+.jh h3{font-weight:800;font-size:19px;letter-spacing:-.015em}
 .jh h3 a{border-bottom:2px solid transparent;transition:border-color .15s}
 .jh h3 a:hover{border-color:currentColor}
 .jh h3 a::after{content:" ↗";font-size:12px;color:var(--mute);font-weight:500}
@@ -114,7 +117,7 @@ dialog{border:0;border-radius:18px;padding:0;width:min(640px,calc(100% - 32px));
 dialog[open]{display:flex;flex-direction:column}
 dialog::backdrop{background:rgba(20,16,31,.55);backdrop-filter:blur(4px)}
 .dh{padding:20px 22px 12px;border-bottom:1px solid var(--line);position:relative}
-.dh h2{font-weight:800;font-size:24px;letter-spacing:-.02em;font-variation-settings:"opsz" 72,"wdth" 85}
+.dh h2{font-weight:800;font-size:24px;letter-spacing:-.02em}
 .dh p{font-size:12.5px;color:var(--mute)}
 .yrs{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
 .yb{font:600 12px var(--f);padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer}
@@ -132,9 +135,9 @@ dialog::backdrop{background:rgba(20,16,31,.55);backdrop-filter:blur(4px)}
   .sheet{grid-template-columns:1fr;border-radius:0}
   aside{order:2;border-right:0;border-top:1px solid var(--line);padding:24px 16px}
   main{padding:24px 16px}
-  .photo{max-width:220px}
-  h1{font-size:44px}
-  .top{flex-direction:column-reverse;gap:10px}
+  .photo{width:92px;border-radius:18px}
+  .top{gap:14px;align-items:flex-start}
+  h1{font-size:30px}
 }
 @media screen and (max-width:420px){.job{grid-template-columns:40px 1fr;gap:10px}.logo{width:40px;height:40px;border-radius:11px}.logo.ns{font-size:14px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -145,9 +148,9 @@ dialog::backdrop{background:rgba(20,16,31,.55);backdrop-filter:blur(4px)}
   .bar,dialog{display:none!important}
   .sheet{max-width:none;width:210mm;height:297mm;box-shadow:none;border-radius:0;grid-template-columns:60mm 1fr}
   aside{padding:7mm 5.5mm;gap:3.6mm}
-  .photo{aspect-ratio:1/1}
+  .photo{width:30mm;border-radius:14px}.top{gap:5mm}.pills{margin-top:2mm}.pills span{font-size:9px;padding:2px 8px}
   main{padding:8mm 7.5mm 5mm}
-  h1{font-size:34px}.title{font-size:12.5px;margin-top:5px}.pitch{font-size:10px;margin-top:5px}
+  h1{font-size:28px}.title{font-size:12.5px;margin-top:5px}.pitch{font-size:10px;margin-top:5px}
   .sec{margin-top:3.5mm}.job{padding:2.6mm 0;grid-template-columns:36px 1fr;gap:10px}.logo{width:36px;height:36px;border-radius:10px}
   .jh h3{font-size:14px}.role{font-size:10.5px}.ctx,.when,.steps div,.clients{font-size:9.4px}
   .num b{font-size:17px}.num{padding:6px 8px}.num span,.tags span,.edu span{font-size:8.6px}.lvl div,.edu b{font-size:9.4px}
@@ -167,8 +170,6 @@ dialog::backdrop{background:rgba(20,16,31,.55);backdrop-filter:blur(4px)}
 <article class="sheet">
 
   <aside>
-    <div class="photo"><img src="assets/clement.jpg" alt="Portrait de Clément Seuron" width="600" height="600"></div>
-
     <div class="contact">
       <div class="h">Contact</div>
       <a href="mailto:clementseuron@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>clementseuron@gmail.com</a>
@@ -180,9 +181,9 @@ dialog::backdrop{background:rgba(20,16,31,.55);backdrop-filter:blur(4px)}
     <div>
       <div class="h">En chiffres</div>
       <div class="nums">
-        <button class="num" id="openRec" aria-haspopup="dialog"><b>50</b><span>recrutements signés · <u>voir la liste</u></span></button>
+        <button class="num" id="openRec" aria-haspopup="dialog"><b>54</b><span>recrutements signés · <u>voir la liste</u></span></button>
         <div class="num"><b>3,9 M€</b><span>de CA généré en 2025</span></div>
-        <div class="num"><b>25</b><span>entreprises clientes</span></div>
+        <div class="num"><b>24</b><span>entreprises clientes</span></div>
         <div class="num"><b>499</b><span>utilisateurs Spote en 8 mois</span></div>
       </div>
     </div>
@@ -220,11 +221,15 @@ dialog::backdrop{background:rgba(20,16,31,.55);backdrop-filter:blur(4px)}
 
   <main>
     <div class="top">
-      <h1>Clément<br>Seuron<span>.</span></h1>
-      <span class="now"><i></i>Fondateur de Spote</span>
+      <div class="photo"><img src="assets/clement.jpg" alt="Portrait de Clément Seuron" width="600" height="600"></div>
+      <div class="id">
+        <span class="now"><i></i>Fondateur de Spote · Paris</span>
+        <h1>Clément Seuron<span>.</span></h1>
+        <p class="title">Tech Recruiter de bout en bout · Talent Acquisition &amp; RH · Créateur de l'app Spote</p>
+      </div>
     </div>
-    <p class="title">Fondateur &amp; CEO de Spote · Tech Recruiter, du développeur au C-level</p>
-    <p class="pitch">Je mets les bonnes personnes au bon endroit. Pendant quatre ans, j'ai recruté <b>des profils tech et produit, jusqu'au B- et C-level</b>, pour TF1, Dior, Sanofi, BNP ou Accor. Aujourd'hui, j'applique la même logique à un autre problème avec <b>Spote</b> : aider un groupe d'amis à choisir où sortir.</p>
+    <p class="pitch">Je mets les bonnes personnes au bon endroit. Recruteur tech <b>de bout en bout</b>, du sourcing au suivi en mission, avec une <b>qualification technique en autonomie</b> et un <b>Master 2 RH</b>, j'ai recruté des profils tech et produit <b>jusqu'au B- et C-level</b> pour TF1, Dior, Sanofi, BNP ou Accor. J'ai aussi <b>conçu et lancé seul une app</b> sur iPhone, Android et web : Spote.</p>
+    <div class="pills"><span style="--c:var(--upfast)">Recrutement tech de bout en bout</span><span style="--c:var(--nexts)">RH &amp; formation d'équipe</span><span style="--c:var(--spote)">Produit &amp; tech : une app lancée</span></div>
 
     <section class="sec">
       <div class="h">Parcours · du plus récent au premier</div>
@@ -261,17 +266,17 @@ dialog::backdrop{background:rgba(20,16,31,.55);backdrop-filter:blur(4px)}
             <div><b>Tech Recruiter, en alternance</b><span>2022 → 2024</span></div>
           </div>
           <ul>
-            <li><b>50 recrutements</b> signés, dont 23 en 2025, et <b>3,9 M€ de CA</b> généré en 2025.</li>
+            <li><b>54 recrutements</b> signés, dont 23 en 2025, et <b>3,9 M€ de CA</b> généré en 2025.</li>
             <li>Recrutement de profils <b>tech et produit jusqu'au B- et C-level</b> : CTO, Head of, Engineering Manager, Tech Lead, Architecte, Product Owner.</li>
-            <li>Grands comptes développés par les candidats placés : <b>10 recrutements chez TF1 et Dior</b>, comptes Accor, Sanofi, Saint-Gobain.</li>
+            <li>Grands comptes développés par les candidats placés : <b>11 recrutements chez TF1 et Dior</b>, comptes Accor, Sanofi, Saint-Gobain.</li>
             <li>Formation et intégration des nouvelles recrues, masterclass tech internes, objectifs KPI et reporting de l'équipe, administration de BoondManager, fiches méthode IA.</li>
           </ul>
-          <div class="clients"><b>Clients :</b> TF1 · Dior · Sanofi · BNP Paribas · Accor · Saint-Gobain · Carrefour · FDJ · Betclic · Kering · TheFork · Banque de France · Bolloré…</div>
+          <div class="clients"><b>Clients :</b> TF1 · Dior · Sanofi · BNP Paribas · Accor · Saint-Gobain · Carrefour · FDJ · Betclic · Kering · TheFork · Banque de France…</div>
         </div>
       </div>
 
       <div class="job" style="--c:var(--nexts)">
-        <a class="logo ns" href="https://www.nextsourcia.com" target="_blank" rel="noopener" aria-label="Site de nextSourcia">nS</a>
+        <a class="logo" href="https://www.nextsourcia.com" target="_blank" rel="noopener" aria-label="Site de nextSourcia"><img src="assets/nextsourcia.png" alt="Logo nextSourcia"></a>
         <div>
           <div class="jh"><h3><a href="https://www.nextsourcia.com" target="_blank" rel="noopener">nextSourcia</a></h3><span class="when">Juil. 2021 → sept. 2022</span></div>
           <div class="role">Talent Acquisition IT</div>
@@ -292,7 +297,7 @@ dialog::backdrop{background:rgba(20,16,31,.55);backdrop-filter:blur(4px)}
 
 <dialog id="rec" aria-labelledby="recTitle">
   <div class="dh">
-    <h2 id="recTitle">50 recrutements signés</h2>
+    <h2 id="recTitle">54 recrutements signés</h2>
     <p>Chez Upfast, de 2022 à 2026. Noms abrégés par discrétion.</p>
     <div class="yrs" id="yrs"></div>
     <button class="x" id="closeRec" aria-label="Fermer">✕</button>
@@ -304,10 +309,10 @@ dialog::backdrop{background:rgba(20,16,31,.55);backdrop-filter:blur(4px)}
 (function(){
   var D=[
     ['Illiasse','RIFKI','Immortal Game','11/2022'],['Jordane','HUY','Kering','11/2022'],
-    ['Elyes','DEROUICHE','FDJ','01/2023'],['Soufien','MHELHALI','Emeria','03/2023'],['Mouadh','BAHA','Blank','03/2023'],['Rodolphe','STOCLIN','Frak','03/2023'],['Arnaud','PRADEILLES','TF1','04/2023'],['Marc','GOSSELIN','Betclic','05/2023'],['Malek','REZGUI','Dior','05/2023'],['Frédéric','PFISTERER','Carrefour','06/2023'],['Marouane','FARIS','Dior','08/2023'],['Abed','HADJ','TheFork','08/2023'],['Alexandre','DAVID','Carrefour','10/2023'],['Ons','BOUCHAALAL','BNP CIB','11/2023'],['Kévin','MONTICONE','NumSpot','12/2023'],
-    ['Hassenne','BEN YOUSSEF','FDJ','01/2024'],['Charles','NGASSAM','Betclic','01/2024'],['Pierre','SZUWKARSKI','NumSpot','02/2024'],['François','FREDERIC','Carrefour','04/2024'],['Nicolas','VIDEAU','Banque de France','09/2024'],['Samir','CHOUCHANI','Bolloré','09/2024'],['Mohamed','BENAIDA','Hitachi','11/2024'],
+    ['Elyes','DEROUICHE','FDJ','01/2023'],['Soufien','MHELHALI','Emeria','03/2023'],['Mouadh','BAHA','Blank','03/2023'],['Rodolphe','STOCLIN','Frak','03/2023'],['Arnaud','PRADEILLES','TF1','04/2023'],['Marc','GOSSELIN','Betclic','05/2023'],['Jean-Baptiste','CADOT','BNP CIB','05/2023'],['Malek','REZGUI','Dior','05/2023'],['Frédéric','PFISTERER','Carrefour','06/2023'],['Marouane','FARIS','Dior','08/2023'],['Abed','HADJ','TheFork','08/2023'],['Alexandre','DAVID','Carrefour','10/2023'],['Ons','BOUCHAALA','BNP CIB','11/2023'],['Mathieu','BATAILLER','TF1','11/2023'],['Kévin','MONTICONE','NumSpot','12/2023'],
+    ['Hassenne','BEN YOUSSEF','FDJ','01/2024'],['Charles','NGASSAM','Betclic','01/2024'],['Pierre','SZUWKARSKI','NumSpot','02/2024'],['François','FREDERIC','Carrefour','04/2024'],['Nicolas','VIDEAU','Banque de France','09/2024'],['Mohamed','BENAIDA','Hitachi','11/2024'],['Asmaa','EZZARROUKI','TheFork','12/2024'],
     ['Azer','TROUDI','TF1','01/2025'],['Jawad','MOHAMMAD','FDJ','01/2025'],['Samantha','ROCCA','Dior','02/2025'],['Sania','MOHIA','Almaviva Santé','02/2025'],['Julien','BROUSSE','Dior','02/2025'],['Damien','ALLAIN','Dior','02/2025'],['Wadii','BASMI','Carrefour','02/2025'],['Guillaume','CHAUSSERON','Rebin','03/2025'],['Wicem','MOKNI','Neobrain','03/2025'],['Alexandre','HISBOE','Sanofi','04/2025'],['Abdelhafid','HAFIDI','Saint-Gobain','05/2025'],['Rudy','CATOIRE','Almaviva Santé','05/2025'],["Cellé","N'DIAYE",'Almaviva Santé','05/2025'],['Hedi','MELLEKH','LegalPlace','06/2025'],['Amani','JERBI','Accor','06/2025'],['Evan','SENDE','Accor','07/2025'],['Amine','BENSLIMANE','Manufactures de Mode','07/2025'],['Lyes','HAMRANI','BNP ITG','09/2025'],['Farouk','EL HAMDI','BNP ITG','09/2025'],['Mohamed','CHAROUEL','TF1','09/2025'],['Haja','RALITERA','TF1','09/2025'],['Arezki','SID ALI','Accor','09/2025'],['Mohsan','BUTT','Saint-Gobain','2025'],
-    ['Ajmirulla','BUSGEETH','Accor','01/2026'],['Pascal','ORFILA','Compagnie des Alpes','01/2026'],['Jeremy','CHANTEPERDRIX','Sanofi','04/2026'],['Wladimir','COUCHI','TF1','2026'],['Yasmine','LARISSA YE','Almaviva Santé','2026']
+    ['Ajmirulla','BUSGEETH','Accor','01/2026'],['Pascal','ORFILA','Compagnie des Alpes','01/2026'],['Jérémy','CHANTEPERDRIX','Sanofi','04/2026'],['Théo','DIMEGLIO','Sanofi','05/2026'],['Pierre-Henri','MARTINON','TheFork','09/2026'],['Wladimir','COUCHI','TF1','2026'],['Yasmine','LARISSA YE','Almaviva Santé','2026']
   ];
   var FULL_NAMES=false; // true = noms complets
   var M=['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
