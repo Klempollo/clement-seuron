@@ -4,762 +4,335 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Clément Seuron</title>
-<meta name="description" content="Clément Seuron — Tech Recruiter (50 recrutements IT, TF1, Dior, Sanofi, BNP…) et fondateur de Spote, l'app qui met un groupe d'accord sur où sortir.">
-<meta name="theme-color" content="#0F0A1E">
+<meta name="description" content="Clément Seuron — Fondateur de Spote et Tech Recruiter. 50 recrutements tech et produit, du développeur au C-level, chez TF1, Dior, Sanofi, BNP, Accor…">
+<meta name="theme-color" content="#FAF8F3">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Clément Seuron — Tech Recruiter & fondateur de Spote">
-<meta property="og:description" content="Mettre les bonnes personnes au bon endroit. 50 recrutements IT, 1 app livrée sur iOS, Android et web.">
+<meta property="og:title" content="Clément Seuron — Fondateur de Spote · Tech Recruiter">
+<meta property="og:description" content="Mettre les bonnes personnes au bon endroit. 50 recrutements tech et produit, une app en ligne sur iOS, Android et web.">
+<meta property="og:image" content="https://klempollo.github.io/clement-seuron/assets/clement.jpg">
 <meta property="og:url" content="https://klempollo.github.io/clement-seuron/">
 <link rel="canonical" href="https://klempollo.github.io/clement-seuron/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230F0A1E'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial Black,Arial' font-weight='900' font-size='30' fill='%23FF5722'%3ECS%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="assets/spote.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#FAFAF7; --bg2:#F2F0EA; --card:#FFFFFF; --ink:#0F0A1E; --ink2:#2D2640; --mute:#6B6580; --line:#E4E1D8;
-  --brand:#FF5722; --brandSoft:#FFE6DC;
-  --spote:#FF5722; --upfast:#3B82F6; --nexts:#10B981; --gold:#F59E0B; --violet:#8B5CF6;
-  --shadow:0 1px 2px rgba(15,10,30,.04),0 8px 24px rgba(15,10,30,.06);
-  --r:20px;
-  --display:'Syne',system-ui,sans-serif; --sans:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif; --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  --desk:#E9E5DC; --paper:#FAF8F3; --side:#F1EDE4; --ink:#14101F; --ink2:#3A3448; --mute:#6E6880; --line:#DDD7CA;
+  --spote:#FF5722; --upfast:#2563EB; --nexts:#0E9F6E;
+  --f:'Bricolage Grotesque',system-ui,-apple-system,sans-serif;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#0F0A1E; --bg2:#160F2B; --card:#1A1330; --ink:#F5F3FA; --ink2:#D9D4E8; --mute:#9C95B3; --line:#2B2347;
-  --brandSoft:#3A1B16; --shadow:0 1px 2px rgba(0,0,0,.3),0 12px 32px rgba(0,0,0,.35);
+  --desk:#07050D; --paper:#14101F; --side:#1B1629; --ink:#F4F1FA; --ink2:#D3CDE2; --mute:#9A93AE; --line:#2E2742; --upfast:#60A5FA; --nexts:#34D399;
 }}
 :root[data-theme="dark"]{
-  --bg:#0F0A1E; --bg2:#160F2B; --card:#1A1330; --ink:#F5F3FA; --ink2:#D9D4E8; --mute:#9C95B3; --line:#2B2347;
-  --brandSoft:#3A1B16; --shadow:0 1px 2px rgba(0,0,0,.3),0 12px 32px rgba(0,0,0,.35);
+  --desk:#07050D; --paper:#14101F; --side:#1B1629; --ink:#F4F1FA; --ink2:#D3CDE2; --mute:#9A93AE; --line:#2E2742; --upfast:#60A5FA; --nexts:#34D399;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;overflow-x:hidden;transition:background .3s,color .3s}
-a{color:inherit}
-::selection{background:var(--brand);color:#fff}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-.mono{font-family:var(--mono)}
-.tag{font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--mute)}
-.tag b{color:var(--brand);font-weight:500}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--desk);color:var(--ink);font-family:var(--f);font-size:13.5px;line-height:1.5;font-variation-settings:"opsz" 14;padding:32px 16px 48px;transition:background .3s,color .3s}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--spote);color:#fff}
 
-/* nav */
-nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,box-shadow .3s,backdrop-filter .3s}
-nav.solid{background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.logo{font-family:var(--display);font-weight:800;font-size:20px;text-decoration:none;letter-spacing:-.02em}
-.logo span{color:var(--brand)}
-.links{display:flex;gap:4px;align-items:center}
-.links a{font-size:14px;font-weight:600;text-decoration:none;color:var(--mute);padding:8px 12px;border-radius:999px;transition:color .2s,background .2s}
-.links a:hover{color:var(--ink);background:var(--bg2)}
-.icon-btn{width:38px;height:38px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer;font-size:16px;transition:transform .2s}
-.icon-btn:hover{transform:rotate(-12deg)}
-.cta{background:var(--ink);color:var(--bg)!important;padding:9px 16px!important}
-.cta:hover{background:var(--brand)!important}
-@media (max-width:820px){.links a:not(.cta){display:none}}
-@media (max-width:480px){.cta{display:none}.logo{font-size:18px}.wrap{padding:0 16px}}
+.bar{max-width:880px;margin:0 auto 14px;display:flex;justify-content:flex-end;gap:8px}
+.tb{font:600 13px var(--f);color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:transform .15s}
+.tb:hover{transform:translateY(-1px)}
 
-/* hero */
-.hero{min-height:100svh;display:flex;align-items:center;padding:110px 0 60px;position:relative}
-.hero::before{content:"";position:absolute;inset:0;background:
-  radial-gradient(600px 400px at 85% 20%,color-mix(in srgb,var(--spote) 18%,transparent),transparent 70%),
-  radial-gradient(500px 380px at 10% 85%,color-mix(in srgb,var(--upfast) 14%,transparent),transparent 70%),
-  radial-gradient(380px 300px at 55% 100%,color-mix(in srgb,var(--nexts) 12%,transparent),transparent 70%);pointer-events:none}
-.hero .wrap{position:relative;width:100%}
-.status{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;padding:7px 14px 7px 10px;border-radius:999px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow)}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--nexts);box-shadow:0 0 0 0 var(--nexts);animation:pulse 2s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--nexts) 60%,transparent)}70%{box-shadow:0 0 0 10px transparent}100%{box-shadow:0 0 0 0 transparent}}
-h1{font-family:var(--display);font-weight:800;font-size:clamp(48px,9vw,112px);line-height:.92;letter-spacing:-.04em;margin:28px 0 24px}
-h1 .last{display:block;-webkit-text-stroke:2px var(--ink);color:transparent}
-.thesis{font-size:clamp(20px,2.6vw,30px);font-weight:600;line-height:1.3;max-width:760px;letter-spacing:-.01em}
-.rot{display:inline-block;color:var(--brand);position:relative;min-width:4ch}
-.rot span{display:inline-block;animation:rotIn .5s cubic-bezier(.2,.9,.3,1.3)}
-@keyframes rotIn{from{opacity:0;transform:translateY(60%) rotate(4deg)}to{opacity:1;transform:none}}
-.lede{color:var(--mute);font-size:17px;max-width:620px;margin-top:18px}
-.roles{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-.role{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-weight:600;font-size:14px;text-decoration:none;transition:transform .2s,border-color .2s}
-.role:hover{transform:translateY(-2px);border-color:var(--c)}
-.role i{width:10px;height:10px;border-radius:3px;background:var(--c)}
-.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:56px}
-.kpi{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:var(--shadow);position:relative;overflow:hidden}
-.kpi::after{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--c)}
-.kpi .n{font-family:var(--display);font-weight:800;font-size:clamp(26px,4vw,44px);white-space:nowrap;line-height:1;letter-spacing:-.03em}
-.kpi .l{font-size:13px;color:var(--mute);margin-top:8px;line-height:1.4}
-@media (max-width:820px){.kpis{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:480px){.kpi{padding:16px 14px}.kpi .n{font-size:26px}}
-.scroll{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);font-family:var(--mono);font-size:11px;color:var(--mute);text-decoration:none;animation:bob 2s ease-in-out infinite}
-@keyframes bob{50%{transform:translate(-50%,6px)}}
+.sheet{max-width:880px;margin:0 auto;background:var(--paper);border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.06),0 24px 60px rgba(20,16,31,.14);display:grid;grid-template-columns:270px 1fr;overflow:hidden}
 
-/* sections */
-section{padding:110px 0}
-.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
-h2{font-family:var(--display);font-weight:800;font-size:clamp(36px,6vw,64px);line-height:1;letter-spacing:-.035em;margin-top:10px}
-h2 em{font-style:normal;color:var(--brand)}
-.sh p{color:var(--mute);max-width:420px}
-.alt{background:var(--bg2)}
+aside{background:var(--side);padding:30px 24px;display:flex;flex-direction:column;gap:22px;border-right:1px solid var(--line)}
+.photo{width:100%;aspect-ratio:1/1;border-radius:18px;overflow:hidden;position:relative;box-shadow:0 0 0 4px var(--paper),0 0 0 5px var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.h{font-weight:700;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:9px;font-variation-settings:"wdth" 90}
+.contact a{display:flex;align-items:center;gap:9px;padding:4px 0;font-weight:500;word-break:break-all;transition:color .15s}
+.contact a[href]:hover{color:var(--spote)}
+.contact svg{width:15px;height:15px;flex:none;color:var(--mute)}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.num{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 11px}
+.num b{display:block;font-weight:800;font-size:24px;line-height:1;letter-spacing:-.02em;font-variation-settings:"opsz" 96,"wdth" 85;white-space:nowrap}
+.num span{display:block;font-size:11px;color:var(--mute);line-height:1.3;margin-top:4px}
+button.num{font:inherit;color:inherit;text-align:left;cursor:pointer;transition:border-color .15s}
+button.num:hover{border-color:var(--upfast)}
+button.num span u{color:var(--upfast);text-decoration:none;font-weight:600}
+.lvl{display:grid;gap:5px}
+.lvl div{display:flex;justify-content:space-between;gap:8px;font-size:12.5px}
+.lvl div b{font-weight:700;white-space:nowrap}
+.lvl div span{color:var(--mute);text-align:right}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tags span{font-size:11.5px;font-weight:500;padding:3px 8px;border-radius:999px;border:1px solid var(--line);background:var(--paper)}
+.edu div{padding:4px 0}
+.edu b{display:block;font-weight:700;font-size:12.5px;line-height:1.3}
+.edu span{font-size:11.5px;color:var(--mute)}
 
-/* thread / chapters */
-.thread{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;position:relative}
-.thread::before{content:"";position:absolute;top:34px;left:8%;right:8%;height:2px;background:linear-gradient(90deg,var(--nexts),var(--upfast),var(--spote));opacity:.5}
-.ch{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;position:relative;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .3s}
-.ch:hover{transform:translateY(-4px)}
-.ch .badge{width:68px;height:68px;margin:-60px 0 16px;border-radius:20px;display:grid;place-items:center;background:var(--c);color:#fff;font-family:var(--display);font-weight:800;font-size:22px;box-shadow:0 10px 24px color-mix(in srgb,var(--c) 40%,transparent);position:relative}
-.ch .when{font-family:var(--mono);font-size:12px;color:var(--c);font-weight:700;letter-spacing:.05em}
-.ch h3{font-family:var(--display);font-size:28px;letter-spacing:-.02em;margin:4px 0 2px}
-.ch .what{font-weight:600;font-size:14px;color:var(--ink2)}
-.ch p{color:var(--mute);font-size:15px;margin:14px 0 18px;flex:1}
-.ch .chap{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute)}
-.ch .go{font-weight:700;font-size:14px;color:var(--c);text-decoration:none}
-.ch .go:hover{text-decoration:underline}
-@media (max-width:900px){.thread{grid-template-columns:1fr;gap:60px;margin-top:40px}.thread::before{display:none}}
+main{padding:34px 36px 30px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+h1{font-weight:800;font-size:52px;line-height:.9;letter-spacing:-.035em;font-variation-settings:"opsz" 96,"wdth" 80}
+h1 span{color:var(--spote)}
+.now{display:inline-flex;align-items:center;gap:7px;font-size:11.5px;font-weight:600;padding:5px 10px;border-radius:999px;border:1px solid var(--line);white-space:nowrap;margin-top:6px}
+.now i{width:7px;height:7px;border-radius:50%;background:var(--nexts);animation:p 2s infinite}
+@keyframes p{50%{opacity:.35}}
+.title{font-size:17px;font-weight:600;margin-top:12px;color:var(--ink2);font-variation-settings:"opsz" 24}
+.pitch{margin-top:10px;font-size:14px;color:var(--ink2);max-width:560px}
+.pitch b{color:var(--ink)}
+.sec{margin-top:24px}
+.sec>.h{display:flex;align-items:center;gap:10px}
+.sec>.h::after{content:"";flex:1;height:1px;background:var(--line)}
 
-/* upfast */
-.split{display:grid;grid-template-columns:1.05fr .95fr;gap:24px;align-items:start}
-@media (max-width:900px){.split{grid-template-columns:1fr}}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px;box-shadow:var(--shadow)}
-.code{font-family:var(--mono);font-size:13.5px;line-height:1.75;background:#0F0A1E;color:#D9D4E8;border-radius:var(--r);padding:24px;overflow-x:auto;border:1px solid #2B2347}
-.code .k{color:#8B5CF6}.code .s{color:#10B981}.code .n{color:#F59E0B}.code .c{color:#6B6580}.code .t{color:#3B82F6}
-.steps{list-style:none;display:grid;gap:2px}
-.steps li{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:18px 0;border-bottom:1px dashed var(--line)}
-.steps li:last-child{border-bottom:0}
-.steps .d{font-family:var(--mono);font-size:12px;color:var(--upfast);font-weight:700;padding-top:3px}
-.steps h4{font-size:17px;font-weight:700}
-.steps p{color:var(--mute);font-size:14.5px;margin-top:4px}
-@media (max-width:560px){.steps li{grid-template-columns:1fr;gap:4px}}
-.wins{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
-.win{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--bg)}
-.win .n{font-family:var(--display);font-weight:800;font-size:28px;color:var(--upfast);line-height:1}
-.win .l{font-size:13px;color:var(--mute);margin-top:6px;line-height:1.4}
-.built{margin-top:18px}
-.built h4{font-size:13px;font-family:var(--mono);color:var(--mute);font-weight:500;margin-bottom:10px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--bg2);border:1px solid var(--line)}
+.job{display:grid;grid-template-columns:52px 1fr;gap:14px;padding:15px 0;border-bottom:1px dashed var(--line)}
+.job:last-child{border-bottom:0}
+.logo{width:52px;height:52px;border-radius:14px;overflow:hidden;display:grid;place-items:center;border:1px solid var(--line);background:#fff}
+.logo img{width:100%;height:100%;object-fit:cover}
+.logo.up img{object-fit:contain}
+.logo.ns{background:linear-gradient(140deg,#0E9F6E,#0B6E8C);color:#fff;font-weight:800;font-size:18px;letter-spacing:-.04em;border:0}
+.jh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.jh h3{font-weight:800;font-size:19px;letter-spacing:-.015em;font-variation-settings:"opsz" 48}
+.jh h3 a{border-bottom:2px solid transparent;transition:border-color .15s}
+.jh h3 a:hover{border-color:currentColor}
+.jh h3 a::after{content:" ↗";font-size:12px;color:var(--mute);font-weight:500}
+.when{font-size:12px;font-weight:600;color:var(--mute);white-space:nowrap}
+.role{font-weight:600;font-size:13.5px;color:var(--c)}
+.ctx{font-size:12.5px;color:var(--mute)}
+ul{list-style:none;margin-top:7px;display:grid;gap:3px}
+li{padding-left:14px;position:relative;color:var(--ink2)}
+li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:2px;background:var(--c)}
+li b{color:var(--ink);font-weight:700}
+.steps{margin-top:8px;display:grid;gap:2px;border-left:2px solid color-mix(in srgb,var(--c) 30%,transparent);padding-left:12px}
+.steps div{display:flex;justify-content:space-between;gap:10px;font-size:12.5px}
+.steps b{font-weight:700}
+.steps span{color:var(--mute);white-space:nowrap}
+.links{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.lk{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:5px 10px;border-radius:9px;border:1px solid var(--line);background:var(--paper);transition:border-color .15s,transform .15s}
+.lk:hover{border-color:var(--c,var(--ink));transform:translateY(-1px)}
+.lk svg{width:14px;height:14px}
+.lk.dark{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.clients{font-size:12px;color:var(--mute);margin-top:8px}
+.clients b{color:var(--ink2);font-weight:600}
+.foot{margin-top:18px;padding-top:12px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;font-size:11.5px;color:var(--mute);flex-wrap:wrap}
+.foot b{color:var(--spote);font-weight:600}
 
-/* track record */
-.marquee{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);margin-bottom:40px}
-.marquee .row{display:flex;gap:44px;width:max-content;animation:mq 40s linear infinite}
-.marquee:hover .row{animation-play-state:paused}
-.marquee span{font-family:var(--display);font-weight:800;font-size:28px;letter-spacing:-.02em;color:var(--mute);opacity:.6;white-space:nowrap}
-@keyframes mq{to{transform:translateX(-50%)}}
-.tr{display:grid;grid-template-columns:340px 1fr;gap:24px;align-items:start}
-@media (max-width:900px){.tr{grid-template-columns:1fr}}
-.bars{display:grid;gap:6px}
-.bar{display:grid;grid-template-columns:130px 1fr 26px;align-items:center;gap:10px;font-size:13px;font-weight:600;cursor:pointer;padding:5px 8px;border-radius:10px;border:1px solid transparent;background:none;color:var(--ink);text-align:left;font-family:inherit;width:100%}
-.bar:hover{background:var(--bg2)}
-.bar.on{border-color:var(--brand);background:var(--brandSoft)}
-.bar .track{display:block;height:10px;background:var(--bg2);border-radius:99px;overflow:hidden}
-.bar .fill{display:block;height:100%;background:linear-gradient(90deg,var(--upfast),var(--violet));border-radius:99px;width:0;transition:width 1s cubic-bezier(.2,.8,.2,1)}
-.bar .c{font-family:var(--mono);color:var(--mute);text-align:right}
-.years{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
-.yb{font-family:var(--mono);font-size:13px;font-weight:700;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;transition:all .2s}
-.yb:hover{border-color:var(--ink)}
-.yb.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.yb small{opacity:.6;font-weight:500;margin-left:4px}
-.search{width:100%;padding:12px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:15px;margin-bottom:14px;outline:none}
-.search:focus{border-color:var(--brand)}
-.list{display:grid;gap:8px;max-height:520px;overflow-y:auto;padding-right:4px}
-.rec{display:grid;grid-template-columns:44px 1fr auto;gap:14px;align-items:center;padding:12px 14px;border-radius:14px;background:var(--card);border:1px solid var(--line);animation:recIn .35s both}
-@keyframes recIn{from{opacity:0;transform:translateY(6px)}}
-.av{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:14px;color:#fff}
-.rec .nm{font-weight:700;font-size:15px;line-height:1.25}
-.rec .rl{font-size:13px;color:var(--mute)}
-.rec .cl{text-align:right}
-.rec .cl b{display:inline-block;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--bg2);border:1px solid var(--line)}
-.rec .cl div{font-family:var(--mono);font-size:11px;color:var(--mute);margin-top:4px}
-.meta{display:flex;justify-content:space-between;font-family:var(--mono);font-size:12px;color:var(--mute);margin-top:12px}
-.empty{padding:30px;text-align:center;color:var(--mute)}
+dialog{border:0;border-radius:18px;padding:0;width:min(640px,calc(100% - 32px));max-height:min(80vh,720px);background:var(--paper);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.35);margin:auto}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:rgba(20,16,31,.55);backdrop-filter:blur(4px)}
+.dh{padding:20px 22px 12px;border-bottom:1px solid var(--line);position:relative}
+.dh h2{font-weight:800;font-size:24px;letter-spacing:-.02em;font-variation-settings:"opsz" 72,"wdth" 85}
+.dh p{font-size:12.5px;color:var(--mute)}
+.yrs{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.yb{font:600 12px var(--f);padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer}
+.yb.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.x{position:absolute;top:16px;right:16px;width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;font-size:14px}
+.rl{padding:6px 22px 18px;overflow-y:auto}
+.r{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}
+.r b{font-weight:600}
+.r em{font-style:normal;font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--side);border:1px solid var(--line)}
+.r span{font-size:11.5px;color:var(--mute);min-width:62px;text-align:right}
 
-/* spote */
-.spote{background:#0F0A1E;color:#F5F3FA;position:relative;overflow:hidden}
-.spote::before{content:"";position:absolute;width:700px;height:700px;right:-200px;top:-200px;background:radial-gradient(circle,rgba(255,87,34,.25),transparent 65%);pointer-events:none}
-.spote .tag{color:#9C95B3}
-.spote h2 em{color:var(--spote)}
-.spote .sh p{color:#9C95B3}
-.sp-grid{display:grid;grid-template-columns:1fr 340px;gap:48px;align-items:center;position:relative}
-@media (max-width:900px){.sp-grid{grid-template-columns:1fr}}
-.sp-pitch{font-size:clamp(22px,3vw,32px);font-weight:700;line-height:1.25;letter-spacing:-.01em}
-.sp-pitch span{color:var(--spote)}
-.sp-text{color:#B9B3CC;margin-top:16px;max-width:560px}
-.sp-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:32px}
-.sp-stat{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:16px}
-.sp-stat .n{font-family:var(--display);font-weight:800;font-size:30px;line-height:1;color:#fff}
-.sp-stat .l{font-size:12.5px;color:#9C95B3;margin-top:6px;line-height:1.35}
-@media (max-width:560px){.sp-stats{grid-template-columns:repeat(2,1fr)}}
-.themes{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
-.th{font-size:13px;font-weight:700;padding:7px 12px;border-radius:999px;border:1px solid}
-.phone{width:300px;max-width:100%;margin:0 auto;aspect-ratio:9/18.5;border-radius:44px;background:#FAFAF7;border:10px solid #1F1838;box-shadow:0 40px 80px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.08);padding:28px 16px 16px;color:#0F0A1E;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
-.phone::before{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:90px;height:22px;background:#1F1838;border-radius:20px}
-.ph-h{font-family:var(--display);font-weight:800;font-size:22px;letter-spacing:-.02em;margin-top:6px}
-.ph-s{font-size:12px;color:#6B6580;margin-top:-6px}
-.av-row{display:flex;margin:4px 0}
-.av-row i{width:26px;height:26px;border-radius:50%;border:2px solid #FAFAF7;margin-right:-8px;display:grid;place-items:center;font-style:normal;font-size:10px;font-weight:800;color:#fff}
-.pc{background:#fff;border:1px solid #E4E1D8;border-radius:16px;padding:12px;display:flex;gap:10px;align-items:center;position:relative;transition:all .4s}
-.pc .em{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:20px}
-.pc b{font-size:14px;display:block;line-height:1.2}
-.pc small{font-size:11.5px;color:#6B6580}
-.pc .vt{margin-left:auto;font-family:var(--mono);font-size:12px;font-weight:700;color:#6B6580}
-.pc.win{border-color:var(--spote);box-shadow:0 8px 20px rgba(255,87,34,.25);transform:scale(1.03)}
-.pc.win .vt{color:var(--spote)}
-.pc.win::after{content:"C'est celui-là";position:absolute;top:-9px;right:10px;background:var(--spote);color:#fff;font-size:10px;font-weight:800;padding:2px 8px;border-radius:99px}
-.ph-btn{margin-top:auto;background:var(--spote);color:#fff;border:0;border-radius:14px;padding:14px;font:inherit;font-weight:800;font-size:15px;cursor:pointer}
-.ph-btn:active{transform:scale(.97)}
-.ai{margin-top:28px;padding:18px 20px;border-radius:16px;border:1px dashed rgba(255,255,255,.18);font-size:14.5px;color:#B9B3CC;max-width:560px}
-.ai b{color:#fff}
-.sp-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
-.btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;padding:12px 18px;border-radius:12px;text-decoration:none;transition:transform .2s}
-.btn:hover{transform:translateY(-2px)}
-.btn.p{background:var(--spote);color:#fff}
-.btn.g{border:1px solid rgba(255,255,255,.2);color:#fff}
-
-/* nextsourcia */
-.ns{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
-.ns .seed{width:120px;height:120px;border-radius:32px;background:color-mix(in srgb,var(--nexts) 14%,var(--card));border:1px solid color-mix(in srgb,var(--nexts) 35%,var(--line));display:grid;place-items:center;font-size:52px}
-@media (max-width:640px){.ns{grid-template-columns:1fr}}
-
-/* skills */
-.sk{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-@media (max-width:900px){.sk{grid-template-columns:1fr}}
-.sk .panel h3{font-size:18px;font-weight:800;display:flex;align-items:center;gap:10px;margin-bottom:6px}
-.sk .panel h3 i{width:10px;height:10px;border-radius:3px;background:var(--c)}
-.sk .panel p{color:var(--mute);font-size:14px;margin-bottom:14px}
-.edu{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
-@media (max-width:900px){.edu{grid-template-columns:1fr}}
-.edu .panel .y{font-family:var(--mono);font-size:12px;color:var(--brand);font-weight:700}
-.edu .panel h4{font-size:17px;margin:4px 0 2px}
-.edu .panel p{color:var(--mute);font-size:14px}
-
-/* vision + contact */
-.vision{text-align:center}
-.vision blockquote{font-family:var(--display);font-weight:700;font-size:clamp(28px,4.6vw,52px);line-height:1.1;letter-spacing:-.03em;max-width:900px;margin:18px auto 0}
-.vision blockquote em{font-style:normal;color:var(--brand)}
-.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px;text-align:left}
-@media (max-width:900px){.pillars{grid-template-columns:1fr}}
-.pillars .panel b{font-family:var(--mono);font-size:12px;color:var(--c)}
-.pillars .panel h4{font-size:19px;margin:6px 0}
-.pillars .panel p{color:var(--mute);font-size:14.5px}
-.contact{background:var(--ink);color:var(--bg);border-radius:32px;padding:clamp(32px,6vw,72px);text-align:center;position:relative;overflow:hidden}
-.contact h2{color:var(--bg)}
-.contact p{opacity:.7;margin:14px auto 0;max-width:520px}
-.contact .acts{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:30px}
-.contact .btn{border:1px solid color-mix(in srgb,var(--bg) 25%,transparent);color:var(--bg)}
-.contact .btn.p{background:var(--brand);border-color:var(--brand);color:#fff}
-.copy{position:relative}
-.copy .ok{position:absolute;top:-30px;left:50%;transform:translateX(-50%);font-size:12px;background:var(--nexts);color:#fff;padding:3px 10px;border-radius:99px;opacity:0;transition:opacity .2s;pointer-events:none;white-space:nowrap}
-.copy.done .ok{opacity:1}
-footer{padding:40px 0 60px;text-align:center;font-size:13px;color:var(--mute)}
-footer button{background:none;border:0;color:var(--brand);font:inherit;cursor:pointer;text-decoration:underline}
-
-/* reveal */
-.rv{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
-.rv.in{opacity:1;transform:none}
-
-/* terminal */
-.term{position:fixed;inset:0;z-index:100;background:rgba(15,10,30,.6);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:16px}
-.term.open{display:flex}
-.tw{width:min(720px,100%);height:min(460px,80vh);background:#0F0A1E;border:1px solid #2B2347;border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.6);display:flex;flex-direction:column;overflow:hidden;font-family:var(--mono);font-size:13.5px;color:#D9D4E8}
-.tw header{display:flex;align-items:center;gap:8px;padding:12px 14px;border-bottom:1px solid #2B2347;color:#6B6580;font-size:12px}
-.tw header i{width:12px;height:12px;border-radius:50%;display:inline-block}
-.tw header button{margin-left:auto;background:none;border:0;color:#9C95B3;font:inherit;cursor:pointer}
-.tout{flex:1;overflow-y:auto;padding:14px 16px;white-space:pre-wrap;line-height:1.6}
-.tin{display:flex;gap:8px;padding:12px 16px;border-top:1px solid #2B2347}
-.tin span{color:#10B981}
-.tin input{flex:1;background:none;border:0;outline:none;color:#fff;font:inherit}
-.o-ok{color:#10B981}.o-br{color:#FF5722}.o-bl{color:#3B82F6}.o-mu{color:#6B6580}.o-y{color:#F59E0B}
-
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media screen and (max-width:820px){
+  body{padding:12px 0 32px}
+  .bar{padding:0 16px}
+  .sheet{grid-template-columns:1fr;border-radius:0}
+  aside{order:2;border-right:0;border-top:1px solid var(--line);padding:24px 16px}
+  main{padding:24px 16px}
+  .photo{max-width:220px}
+  h1{font-size:44px}
+  .top{flex-direction:column-reverse;gap:10px}
+}
+@media screen and (max-width:420px){.job{grid-template-columns:40px 1fr;gap:10px}.logo{width:40px;height:40px;border-radius:11px}.logo.ns{font-size:14px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media print{
-  nav,.scroll,.marquee,.term,footer,.phone,.ph-btn,.contact .acts,.years,.search{display:none!important}
-  body{background:#fff;color:#000}
-  section{padding:28px 0;break-inside:avoid}
-  .hero{min-height:auto;padding:20px 0}
-  .rv{opacity:1;transform:none}
-  .list{max-height:none;overflow:visible}
-  .spote{background:#fff;color:#000}.spote *{color:#000!important}
+  @page{size:A4;margin:0}
+  :root,:root[data-theme="dark"]{--desk:#fff;--paper:#fff;--side:#F1EDE4;--ink:#14101F;--ink2:#3A3448;--mute:#6E6880;--line:#DDD7CA;--upfast:#2563EB;--nexts:#0E9F6E}
+  body{padding:0;font-size:9.6px;line-height:1.42;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .bar,dialog{display:none!important}
+  .sheet{max-width:none;width:210mm;height:297mm;box-shadow:none;border-radius:0;grid-template-columns:60mm 1fr}
+  aside{padding:7mm 5.5mm;gap:3.6mm}
+  .photo{aspect-ratio:1/1}
+  main{padding:8mm 7.5mm 5mm}
+  h1{font-size:34px}.title{font-size:12.5px;margin-top:5px}.pitch{font-size:10px;margin-top:5px}
+  .sec{margin-top:3.5mm}.job{padding:2.6mm 0;grid-template-columns:36px 1fr;gap:10px}.logo{width:36px;height:36px;border-radius:10px}
+  .jh h3{font-size:14px}.role{font-size:10.5px}.ctx,.when,.steps div,.clients{font-size:9.4px}
+  .num b{font-size:17px}.num{padding:6px 8px}.num span,.tags span,.edu span{font-size:8.6px}.lvl div,.edu b{font-size:9.4px}
+  .tags span{padding:1px 6px}.lk{padding:2px 7px;font-size:9px}.lk svg{width:11px;height:11px}
+  ul{gap:1px;margin-top:3px}.links{margin-top:5px}.foot{margin-top:2mm;padding-top:2mm}
+  .now i{animation:none}
 }
 </style>
 </head>
 <body>
 
-<nav id="nav">
-  <div class="wrap">
-    <a href="#top" class="logo">clément<span>.</span>seuron</a>
-    <div class="links">
-      <a href="#fil">Parcours</a>
-      <a href="#upfast">Upfast</a>
-      <a href="#recrutements">Recrutements</a>
-      <a href="#spote">Spote</a>
-      <a href="#vision">Vision</a>
-      <button class="icon-btn" id="themeBtn" aria-label="Changer de thème" title="Clair / sombre">◐</button>
-      <a href="#contact" class="cta">Me contacter</a>
-    </div>
-  </div>
-</nav>
+<div class="bar">
+  <button class="tb" id="theme" aria-label="Changer de thème">◐ Thème</button>
+  <button class="tb" onclick="window.print()">⤓ Télécharger en PDF</button>
+</div>
 
-<header class="hero" id="top">
-  <div class="wrap">
-    <div class="status"><span class="dot"></span>Paris · Tech Recruiter &amp; fondateur de Spote</div>
-    <h1>Clément<span class="last">Seuron</span></h1>
-    <p class="thesis">Mettre les bonnes personnes au bon <span class="rot" id="rot"><span>poste</span></span></p>
-    <p class="lede">Chasseur de têtes IT depuis 2021, j'ai placé des développeurs, architectes et tech leads chez TF1, Dior, Sanofi ou BNP. Puis j'ai appliqué la même obsession à un autre problème&nbsp;: aider un groupe d'amis à choisir où sortir. Ça s'appelle Spote.</p>
-    <div class="roles">
-      <a href="#nextsourcia" class="role" style="--c:var(--nexts)"><i></i>nextSourcia · les débuts</a>
-      <a href="#upfast" class="role" style="--c:var(--upfast)"><i></i>Upfast · le métier</a>
-      <a href="#spote" class="role" style="--c:var(--spote)"><i></i>Spote · la vision</a>
-    </div>
-    <div class="kpis">
-      <div class="kpi" style="--c:var(--upfast)"><div class="n" data-count="50">0</div><div class="l">recrutements IT signés depuis 2022</div></div>
-      <div class="kpi" style="--c:var(--gold)"><div class="n"><span data-count="3.9" data-dec="1">0</span>&nbsp;M€</div><div class="l">de chiffre d'affaires généré en 2025</div></div>
-      <div class="kpi" style="--c:var(--violet)"><div class="n" data-count="25">0</div><div class="l">entreprises clientes, des grands comptes aux scale-ups</div></div>
-      <div class="kpi" style="--c:var(--spote)"><div class="n" data-count="499">0</div><div class="l">utilisateurs sur Spote en 8 mois, iOS, Android et web</div></div>
-    </div>
-  </div>
-  <a href="#fil" class="scroll">↓ défiler</a>
-</header>
+<article class="sheet">
 
-<!-- FIL ROUGE -->
-<section id="fil">
-  <div class="wrap">
-    <div class="sh rv">
-      <div><div class="tag"><b>01</b> // le fil rouge</div><h2>Trois chapitres,<br>une seule <em>obsession</em>.</h2></div>
-      <p>Comprendre ce que les gens veulent vraiment, et trouver l'endroit où ils seront bien. Un poste pour un candidat, un lieu pour un groupe.</p>
-    </div>
-    <div class="thread">
-      <article class="ch rv" style="--c:var(--nexts)" id="nextsourcia">
-        <div class="badge">nS</div>
-        <div class="chap">Chapitre 1 · Les débuts</div>
-        <div class="when">JUIL. 2021 → SEPT. 2022</div>
-        <h3>nextSourcia</h3>
-        <div class="what">Talent Acquisition IT · ESN d'infogérance · Valbonne</div>
-        <p>Mon premier terrain : apprendre le cycle complet, du sourcing à l'intégration, sur des profils cloud, systèmes, réseau, DevOps et direction de projet. Pour la banque, l'assurance, l'industrie, l'agroalimentaire, le e-commerce.</p>
-        <a class="go" href="#nextsourcia-d">Ce que j'y ai appris →</a>
-      </article>
-      <article class="ch rv" style="--c:var(--upfast)">
-        <div class="badge mono">&lt;/&gt;</div>
-        <div class="chap">Chapitre 2 · Le métier</div>
-        <div class="when">OCT. 2022 → DÉC. 2026</div>
-        <h3>Upfast</h3>
-        <div class="what">Tech Recruiter → Référent Talent Acquisition → associé</div>
-        <p>Cabinet de chasse IT parisien. D'alternant à référent de l'équipe recrutement, puis associé en 2025. 50 recrutements signés, des comptes ouverts chez TF1, Sanofi, Accor, Saint-Gobain, et les outils qui font tourner l'équipe.</p>
-        <a class="go" href="#upfast">Le détail →</a>
-      </article>
-      <article class="ch rv" style="--c:var(--spote)">
-        <div class="badge">S</div>
-        <div class="chap">Chapitre 3 · La vision</div>
-        <div class="when">OCT. 2023 → AUJOURD'HUI</div>
-        <h3>Spote</h3>
-        <div class="what">Fondateur · produit, design, croissance</div>
-        <p>L'app qui met fin au « on va où ce soir ? ». Chacun donne ses envies, Spote propose trois lieux qui conviennent à tout le groupe, on vote, c'est décidé. En ligne sur iOS, Android et web.</p>
-        <a class="go" href="#spote">Découvrir →</a>
-      </article>
-    </div>
-  </div>
-</section>
+  <aside>
+    <div class="photo"><img src="assets/clement.jpg" alt="Portrait de Clément Seuron" width="600" height="600"></div>
 
-<!-- UPFAST -->
-<section id="upfast" class="alt">
-  <div class="wrap">
-    <div class="sh rv">
-      <div><div class="tag"><b>02</b> // le métier</div><h2>Upfast<span style="color:var(--upfast)">.</span></h2></div>
-      <p>Cabinet de chasse spécialisé IT, fondé en 2020. Il relie les meilleurs talents de la French Tech aux grandes DSI, startups et scale-ups.</p>
+    <div class="contact">
+      <div class="h">Contact</div>
+      <a href="mailto:clementseuron@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>clementseuron@gmail.com</a>
+      <a href="https://www.linkedin.com/in/cl%C3%A9ment-seuron-8054441b0/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
+      <a href="https://spote.co" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>spote.co</a>
+      <a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Paris, France</a>
     </div>
-    <div class="split">
-      <div class="panel rv">
-        <ol class="steps">
-          <li><div class="d">2025 → 2026</div><div><h4>Associé</h4><p>Entrée au capital (pacte d'associés et BSPCE 2025). Je recrute, je forme, et je construis les outils qui font tourner l'équipe.</p></div></li>
-          <li><div class="d">2024 → 2026</div><div><h4>Référent Talent Acquisition IT</h4><p>Stratégie de sourcing qualitative et volumétrique. Formation et intégration des nouvelles recrues. Masterclass internes (dev, cloud, réseau, cybersécurité). Qualification technique en autonomie sur des profils seniors : tech lead, architecte, engineering manager, CTO.</p></div></li>
-          <li><div class="d">2022 → 2024</div><div><h4>Tech Recruiter (alternance)</h4><p>Sourcing de bout en bout pour TF1, Betclic, FDJ, Dior, Carrefour et des scale-ups comme Blank, Immortal Game ou Frak. Des comptes ouverts grâce aux candidats placés.</p></div></li>
-        </ol>
+
+    <div>
+      <div class="h">En chiffres</div>
+      <div class="nums">
+        <button class="num" id="openRec" aria-haspopup="dialog"><b>50</b><span>recrutements signés · <u>voir la liste</u></span></button>
+        <div class="num"><b>3,9 M€</b><span>de CA généré en 2025</span></div>
+        <div class="num"><b>25</b><span>entreprises clientes</span></div>
+        <div class="num"><b>499</b><span>utilisateurs Spote en 8 mois</span></div>
       </div>
-      <div>
-        <pre class="code rv"><span class="c">// clement.upfast.json</span>
-{
-  <span class="t">"role"</span>: <span class="s">"Référent Talent Acquisition IT"</span>,
-  <span class="t">"recrutements"</span>: <span class="n" id="jsonTotal">50</span>,
-  <span class="t">"ca_2025"</span>: <span class="s">"3,9 M€"</span>,
-  <span class="t">"presentations_2025"</span>: <span class="n">90</span>,
-  <span class="t">"suivi_en_mission"</span>: <span class="n">4.5</span><span class="c">/5 // évaluation manager</span>,
-  <span class="t">"maitrise_stacks"</span>: <span class="n">4.5</span><span class="c">/5</span>,
-  <span class="t">"associe"</span>: <span class="k">true</span>
-}</pre>
-        <div class="wins rv">
-          <div class="win"><div class="n">23</div><div class="l">recrutements sur la seule année 2025</div></div>
-          <div class="win"><div class="n">10</div><div class="l">recrutements chez TF1 et Dior, mes deux comptes phares</div></div>
-        </div>
-        <div class="panel built rv">
-          <h4>// ce que j'ai construit pour l'équipe</h4>
-          <div class="chips">
-            <span class="chip">Objectifs KPI Head Hunter</span>
-            <span class="chip">Reporting hebdo &amp; mensuel</span>
-            <span class="chip">Admin BoondManager</span>
-            <span class="chip">App Survey consultants</span>
-            <span class="chip">Formation onboarding</span>
-            <span class="chip">6 fiches méthode IA</span>
-            <span class="chip">Guide qualification JS / React</span>
-            <span class="chip">Masterclass IT</span>
+    </div>
+
+    <div>
+      <div class="h">Niveaux recrutés</div>
+      <div class="lvl">
+        <div><b>C-level</b><span>CTO, CPO</span></div>
+        <div><b>B-level</b><span>Head of, VP, Eng. Manager</span></div>
+        <div><b>Lead &amp; expert</b><span>Tech Lead, Architecte</span></div>
+        <div><b>Produit</b><span>PO, Proxy PO, PM</span></div>
+        <div><b>Tech</b><span>Dev, Data, DevOps, Cyber, ERP</span></div>
+      </div>
+    </div>
+
+    <div>
+      <div class="h">Savoir-faire</div>
+      <div class="tags">
+        <span>Chasse de profils rares</span><span>Qualification technique</span><span>Closing</span><span>Suivi en mission</span><span>KPI recrutement</span><span>Formation d'équipe</span><span>Vision produit</span><span>Roadmap</span><span>Tests terrain</span><span>Pilotage d'agents IA</span>
+      </div>
+    </div>
+
+    <div class="edu">
+      <div class="h">Formation</div>
+      <div><b>Master 2 Direction des RH</b><span>CESI École d'ingénieurs · 2022 → 2024</span></div>
+      <div><b>Licence Économie &amp; Management des RH</b><span>Université Côte d'Azur · 2021 → 2022</span></div>
+      <div><b>DUT GEA</b><span>IUT Nice Côte d'Azur · 2019 → 2021</span></div>
+    </div>
+
+    <div>
+      <div class="h">Langues &amp; à côté</div>
+      <div class="tags"><span>Français natif</span><span>Anglais professionnel</span><span>Skate</span><span>Échecs</span><span>Jeux de stratégie</span></div>
+    </div>
+  </aside>
+
+  <main>
+    <div class="top">
+      <h1>Clément<br>Seuron<span>.</span></h1>
+      <span class="now"><i></i>Fondateur de Spote</span>
+    </div>
+    <p class="title">Fondateur &amp; CEO de Spote · Tech Recruiter, du développeur au C-level</p>
+    <p class="pitch">Je mets les bonnes personnes au bon endroit. Pendant quatre ans, j'ai recruté <b>des profils tech et produit, jusqu'au B- et C-level</b>, pour TF1, Dior, Sanofi, BNP ou Accor. Aujourd'hui, j'applique la même logique à un autre problème avec <b>Spote</b> : aider un groupe d'amis à choisir où sortir.</p>
+
+    <section class="sec">
+      <div class="h">Parcours · du plus récent au premier</div>
+
+      <div class="job" style="--c:var(--spote)">
+        <a class="logo" href="https://spote.co" target="_blank" rel="noopener" aria-label="Site de Spote"><img src="assets/spote.png" alt="Logo Spote"></a>
+        <div>
+          <div class="jh"><h3><a href="https://spote.co" target="_blank" rel="noopener">Spote</a></h3><span class="when">Oct. 2023 → aujourd'hui</span></div>
+          <div class="role">Fondateur &amp; CEO</div>
+          <div class="ctx">App mobile et web · « Moins de débats. Une décision. » · Paris</div>
+          <ul>
+            <li>Créé l'app qui met un groupe d'accord sur <b>où sortir</b> : chacun donne ses envies, Spote propose 3 lieux qui conviennent à tous, le groupe vote.</li>
+            <li>En ligne depuis mars 2026 sur <b>iPhone, Android et web</b> : <b>499 utilisateurs</b> et <b>574 sorties</b> lancées en 8 mois.</li>
+            <li>Produit conçu de A à Z sans être développeur : vision, règles métier, design, tests terrain. Le code est écrit par <b>une équipe d'agents IA que je pilote</b>.</li>
+            <li>4 thèmes (restaurants, bars, activités, soirées), 537 adresses choisies à la main dans 23 villes, messagerie de groupe, 3 langues.</li>
+          </ul>
+          <div class="links" style="--c:var(--spote)">
+            <a class="lk dark" href="https://apps.apple.com/fr/app/spote-o%C3%B9-sortir-entre-amis/id6761768878" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.97.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.77 1.1 1.68 2.34 2.87 2.3 1.15-.05 1.59-.75 2.98-.75 1.39 0 1.78.75 3 .72 1.24-.02 2.02-1.12 2.78-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.43-3.68zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.38-.59.68-1.1 1.77-.96 2.81 1.02.08 2.06-.52 2.69-1.3z"/></svg>App Store</a>
+            <a class="lk dark" href="https://play.google.com/store/apps/details?id=com.spote.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1zm11.3 11.3 2.4 2.4-11.5 6.6 9.1-9zm3.6-3.6 2.9 1.7c.8.5.8 1.6 0 2.1l-2.9 1.7-2.6-2.6 2.6-2.9zM5.8 1.9l11.5 6.6-2.4 2.4-9.1-9z"/></svg>Google Play</a>
+            <a class="lk" href="https://app.spote.co" target="_blank" rel="noopener">Essayer sur le web ↗</a>
           </div>
         </div>
       </div>
-    </div>
-  </div>
-</section>
 
-<!-- TRACK RECORD -->
-<section id="recrutements">
-  <div class="wrap">
-    <div class="sh rv">
-      <div><div class="tag"><b>03</b> // track record</div><h2>Ils ont <em>signé</em>.</h2></div>
-      <p>Chaque ligne est une personne qui a changé de vie professionnelle. Filtre par année, par client, ou cherche un nom.</p>
-    </div>
-    <div class="marquee rv" aria-hidden="true"><div class="row" id="mq"></div></div>
-    <div class="tr">
-      <div class="panel rv">
-        <div class="tag" style="margin-bottom:14px">// par client · clique pour filtrer</div>
-        <div class="bars" id="bars"></div>
-      </div>
-      <div class="rv">
-        <div class="years" id="years"></div>
-        <input class="search" id="q" type="search" placeholder="Chercher un nom, un client, un poste…" aria-label="Rechercher un recrutement">
-        <div class="list" id="list"></div>
-        <div class="meta"><span id="count"></span><span>// noms abrégés par discrétion</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SPOTE -->
-<section id="spote" class="spote">
-  <div class="wrap">
-    <div class="sh rv">
-      <div><div class="tag"><b>04</b> // la vision</div><h2>Spote<em>.</em></h2></div>
-      <p>« Moins de débats. Une décision. » Fondée en octobre 2023, en ligne depuis mars 2026.</p>
-    </div>
-    <div class="sp-grid">
-      <div>
-        <p class="sp-pitch rv">Vous êtes six, vous voulez sortir, personne ne veut choisir. <span>Spote décide avec vous, en 2 minutes.</span></p>
-        <p class="sp-text rv">Chacun coche ses envies (budget, ambiance, distance). Le moteur cherche les lieux qui conviennent à tout le groupe, pas seulement à la majorité, et place le point de rendez-vous à égale distance de chacun. Trois propositions, un vote, c'est réglé.</p>
-        <div class="sp-stats rv">
-          <div class="sp-stat"><div class="n" data-count="499">0</div><div class="l">utilisateurs inscrits depuis le 31 mars 2026</div></div>
-          <div class="sp-stat"><div class="n" data-count="574">0</div><div class="l">sorties lancées par de vrais groupes</div></div>
-          <div class="sp-stat"><div class="n">3</div><div class="l">plateformes : iPhone, Android, navigateur</div></div>
-          <div class="sp-stat"><div class="n" data-count="537">0</div><div class="l">adresses sélectionnées à la main dans 23 villes</div></div>
-          <div class="sp-stat"><div class="n">3</div><div class="l">langues : français, anglais, espagnol</div></div>
-          <div class="sp-stat"><div class="n" data-count="3000" data-prefix="+">0</div><div class="l">versions du code livrées</div></div>
-        </div>
-        <div class="themes rv">
-          <span class="th" style="color:#F97316;border-color:#F9731655">Restaurants</span>
-          <span class="th" style="color:#10B981;border-color:#10B98155">Bars &amp; cafés</span>
-          <span class="th" style="color:#3B82F6;border-color:#3B82F655">Activités</span>
-          <span class="th" style="color:#8B5CF6;border-color:#8B5CF655">Soirées</span>
-        </div>
-        <div class="ai rv"><b>Je ne suis pas développeur.</b> J'ai conçu Spote, écrit chaque règle métier et piloté une équipe d'agents IA pour le code, les tests et la sécurité. Résultat : une app native, un site web, une messagerie de groupe et un moteur de recommandation, conçus et maintenus par une seule personne.</div>
-        <div class="sp-links rv">
-          <a class="btn p" href="https://spote.co" target="_blank" rel="noopener">spote.co ↗</a>
-          <a class="btn g" href="https://app.spote.co" target="_blank" rel="noopener">Essayer sur le web ↗</a>
+      <div class="job" style="--c:var(--upfast)">
+        <a class="logo up" href="https://upfast.io" target="_blank" rel="noopener" aria-label="Site d'Upfast"><img src="assets/upfast-mark.png" alt="Logo Upfast"></a>
+        <div>
+          <div class="jh"><h3><a href="https://upfast.io" target="_blank" rel="noopener">Upfast</a></h3><span class="when">Oct. 2022 → déc. 2026</span></div>
+          <div class="role">Associé · Référent Talent Acquisition tech &amp; produit</div>
+          <div class="ctx">Cabinet de chasse spécialisé tech · Paris</div>
+          <div class="steps">
+            <div><b>Associé</b><span>2025 → 2026</span></div>
+            <div><b>Référent Talent Acquisition IT</b><span>2024 → 2026</span></div>
+            <div><b>Tech Recruiter, en alternance</b><span>2022 → 2024</span></div>
+          </div>
+          <ul>
+            <li><b>50 recrutements</b> signés, dont 23 en 2025, et <b>3,9 M€ de CA</b> généré en 2025.</li>
+            <li>Recrutement de profils <b>tech et produit jusqu'au B- et C-level</b> : CTO, Head of, Engineering Manager, Tech Lead, Architecte, Product Owner.</li>
+            <li>Grands comptes développés par les candidats placés : <b>10 recrutements chez TF1 et Dior</b>, comptes Accor, Sanofi, Saint-Gobain.</li>
+            <li>Formation et intégration des nouvelles recrues, masterclass tech internes, objectifs KPI et reporting de l'équipe, administration de BoondManager, fiches méthode IA.</li>
+          </ul>
+          <div class="clients"><b>Clients :</b> TF1 · Dior · Sanofi · BNP Paribas · Accor · Saint-Gobain · Carrefour · FDJ · Betclic · Kering · TheFork · Banque de France · Bolloré…</div>
         </div>
       </div>
-      <div class="rv">
-        <div class="phone" aria-label="Aperçu interactif de Spote">
-          <div class="ph-h">On va où ce soir&nbsp;?</div>
-          <div class="ph-s">6 amis · 3 propositions · vote en cours</div>
-          <div class="av-row"><i style="background:#F97316">L</i><i style="background:#10B981">M</i><i style="background:#3B82F6">S</i><i style="background:#8B5CF6">A</i><i style="background:#F59E0B">J</i><i style="background:#FF5722">C</i></div>
-          <div class="pc" data-v="0"><div class="em" style="background:#FFEDD5">🍜</div><div><b>Ramen du canal</b><small>10e · 15 € · ★ 4,7</small></div><span class="vt">0</span></div>
-          <div class="pc" data-v="0"><div class="em" style="background:#D1FAE5">🍸</div><div><b>Le bar à côté</b><small>11e · 9 € · ★ 4,6</small></div><span class="vt">0</span></div>
-          <div class="pc" data-v="0"><div class="em" style="background:#EDE9FE">🎳</div><div><b>Bowling de Bercy</b><small>12e · 12 € · ★ 4,5</small></div><span class="vt">0</span></div>
-          <button class="ph-btn" id="vote">Lancer le vote</button>
+
+      <div class="job" style="--c:var(--nexts)">
+        <a class="logo ns" href="https://www.nextsourcia.com" target="_blank" rel="noopener" aria-label="Site de nextSourcia">nS</a>
+        <div>
+          <div class="jh"><h3><a href="https://www.nextsourcia.com" target="_blank" rel="noopener">nextSourcia</a></h3><span class="when">Juil. 2021 → sept. 2022</span></div>
+          <div class="role">Talent Acquisition IT</div>
+          <div class="ctx">ESN spécialisée en infogérance · Valbonne, Sophia Antipolis · en parallèle de ma licence RH</div>
+          <ul>
+            <li>Gestion du <b>cycle de recrutement complet</b>, du sourcing à l'intégration du consultant chez le client.</li>
+            <li>Sourcing et pré-qualification de profils <b>cloud, systèmes, réseau et DevOps</b>, ainsi que de directeurs et chefs de projet.</li>
+            <li>Clients dans la <b>banque, l'assurance, l'industrie, l'agroalimentaire et le e-commerce</b>.</li>
+            <li>Suivi des recrutements et propositions d'amélioration des process RH : la base de la méthode déployée ensuite chez Upfast.</li>
+          </ul>
         </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<!-- NEXTSOURCIA detail + SKILLS -->
-<section id="savoir-faire" class="alt">
-  <div class="wrap">
-    <div class="sh rv">
-      <div><div class="tag"><b>05</b> // savoir-faire</div><h2>Ce que je sais <em>faire</em>.</h2></div>
-      <p>Le recrutement m'a appris à lire les gens. Spote m'a appris à construire pour eux.</p>
-    </div>
-    <div class="panel ns rv" id="nextsourcia-d" style="margin-bottom:16px">
-      <div class="seed">🌱</div>
-      <div>
-        <div class="tag" style="color:var(--nexts)">// nextSourcia · là où tout a commencé</div>
-        <h3 style="font-size:22px;margin:4px 0 6px">Apprendre le métier par le terrain</h3>
-        <p style="color:var(--mute)">Sourcing et pré-qualification, gestion complète du processus jusqu'à l'intégration, propositions d'amélioration RH. C'est là que j'ai appris à parler infra avec un admin système et budget avec un DSI, en parallèle de ma licence RH.</p>
-      </div>
-    </div>
-    <div class="sk">
-      <div class="panel rv" style="--c:var(--upfast)">
-        <h3><i></i>Recrutement tech</h3>
-        <p>Chasse de profils rares, qualification technique et métier, closing, suivi en mission.</p>
-        <div class="chips"><span class="chip">CTO · Tech Lead</span><span class="chip">Architecte</span><span class="chip">Engineering Manager</span><span class="chip">Full-stack · Mobile</span><span class="chip">Data · ML</span><span class="chip">DevOps · Cloud</span><span class="chip">Cybersécurité</span><span class="chip">SAP · Dynamics</span><span class="chip">LinkedIn Recruiter</span><span class="chip">BoondManager</span></div>
-      </div>
-      <div class="panel rv" style="--c:var(--spote)">
-        <h3><i></i>Produit &amp; entrepreneuriat</h3>
-        <p>De l'idée au produit en ligne : vision, priorités, design, tests sur le terrain, mise en production.</p>
-        <div class="chips"><span class="chip">Vision produit</span><span class="chip">Roadmap</span><span class="chip">Tests utilisateurs terrain</span><span class="chip">Pilotage d'agents IA</span><span class="chip">Lecture des métriques</span><span class="chip">RGPD &amp; conformité stores</span><span class="chip">Pitch investisseurs</span></div>
-      </div>
-      <div class="panel rv" style="--c:var(--nexts)">
-        <h3><i></i>RH &amp; leadership</h3>
-        <p>Former, structurer, mesurer. Rendre une équipe autonome avec des outils simples.</p>
-        <div class="chips"><span class="chip">KPI recrutement</span><span class="chip">Formation &amp; onboarding</span><span class="chip">Audit RH</span><span class="chip">GEPP · QVCT</span><span class="chip">Rémunération</span><span class="chip">Anglais professionnel</span></div>
-      </div>
-    </div>
-    <div class="edu">
-      <div class="panel rv"><div class="y">2022 → 2024</div><h4>Master 2 Direction des RH</h4><p>CESI École d'ingénieurs, en alternance chez Upfast</p></div>
-      <div class="panel rv"><div class="y">2021 → 2022</div><h4>Licence Économie &amp; Management des RH</h4><p>Université Côte d'Azur</p></div>
-      <div class="panel rv"><div class="y">2019 → 2021</div><h4>DUT Gestion des Entreprises et des Administrations</h4><p>IUT Nice Côte d'Azur</p></div>
-    </div>
-  </div>
-</section>
+    <div class="foot"><span>Mis à jour en décembre 2026</span><a href="https://klempollo.github.io/clement-seuron/"><b>klempollo.github.io/clement-seuron</b></a></div>
+  </main>
+</article>
 
-<!-- VISION -->
-<section id="vision" class="vision">
-  <div class="wrap">
-    <div class="tag rv"><b>06</b> // vision</div>
-    <blockquote class="rv">Un bon recrutement, c'est un humain au bon endroit. Une bonne soirée aussi. <em>Je construis les outils qui font ce match.</em></blockquote>
-    <div class="pillars">
-      <div class="panel rv" style="--c:var(--upfast)"><b>// les gens d'abord</b><h4>Écouter avant de proposer</h4><p>Un candidat ne cherche pas un salaire, il cherche un endroit où il sera bien. Un groupe ne cherche pas un restaurant, il cherche une bonne soirée ensemble.</p></div>
-      <div class="panel rv" style="--c:var(--spote)"><b>// la preuve</b><h4>Mesurer, pas supposer</h4><p>KPI hebdomadaires chez Upfast, tests sur le terrain avec de vrais groupes pour Spote. Une décision se prend sur des chiffres, pas sur une intuition.</p></div>
-      <div class="panel rv" style="--c:var(--nexts)"><b>// la suite</b><h4>Faire grandir Spote</h4><p>Devenir le réflexe de chaque groupe d'amis en France, puis en Europe. Et continuer à mettre ma connaissance des talents tech au service de ceux qui recrutent.</p></div>
-    </div>
+<dialog id="rec" aria-labelledby="recTitle">
+  <div class="dh">
+    <h2 id="recTitle">50 recrutements signés</h2>
+    <p>Chez Upfast, de 2022 à 2026. Noms abrégés par discrétion.</p>
+    <div class="yrs" id="yrs"></div>
+    <button class="x" id="closeRec" aria-label="Fermer">✕</button>
   </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact" style="padding-top:0">
-  <div class="wrap">
-    <div class="contact rv">
-      <div class="tag" style="color:inherit;opacity:.6">// contact</div>
-      <h2>On en parle&nbsp;?</h2>
-      <p>Un recrutement tech, un projet, une question sur Spote, ou juste un café. Je réponds vite.</p>
-      <div class="acts">
-        <button class="btn p copy" id="mail"><span class="ok">Adresse copiée</span>✉ clementseuron@gmail.com</button>
-        <a class="btn" href="https://www.linkedin.com/in/cl%C3%A9ment-seuron-8054441b0/" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <button class="btn" onclick="window.print()" style="background:none;cursor:pointer;font:inherit;font-weight:700">⤓ Version PDF</button>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer>
-  Fait main à Paris · 2026 · <button id="openTerm">ouvrir le terminal</button> <span class="mono">(ou ↑↑↓↓←→←→BA)</span>
-</footer>
-
-<div class="term" id="term" role="dialog" aria-label="Terminal">
-  <div class="tw">
-    <header><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i>&nbsp; clement@seuron: ~<button id="closeTerm">échap · fermer</button></header>
-    <div class="tout" id="tout"></div>
-    <div class="tin"><span>❯</span><input id="tin" autocomplete="off" spellcheck="false" aria-label="Commande"></div>
-  </div>
-</div>
+  <div class="rl" id="rl"></div>
+</dialog>
 
 <script>
 (function(){
-  /* ---------- data ---------- */
-  // y = année de démarrage (déduite de la date), r = poste quand il est connu
   var D=[
-    ['Illiasse','RIFKI','IMMORTAL GAME','21/11/2022','Dev React Native'],
-    ['Jordane','HUY','KERING','21/11/2022','Dev iOS'],
-    ['Elyes','DEROUICHE','LFDJ','30/01/2023',''],
-    ['Soufien','MHELHALI','EMERIA','13/03/2023','Dev full-stack senior'],
-    ['Mouadh','BAHA','BLANK','20/03/2023','Architecte AWS'],
-    ['Rodolphe','STOCLIN','FRAK','20/03/2023','Dev front'],
-    ['Arnaud','PRADEILLES','TF1','18/04/2023','Software craftsman'],
-    ['Marc','GOSSELIN','BETCLIC','15/05/2023','Lead tech'],
-    ['Malek','REZGUI','DIOR','17/05/2023','Dev React'],
-    ['Frédéric','PFISTERER','CARREFOUR','19/06/2023','Dev React'],
-    ['Marouane','FARIS','DIOR','21/08/2023','Dev React'],
-    ['Abed','HADJ','THEFORK','21/08/2023','Dev full-stack Node / React'],
-    ['Alexandre','DAVID','CARREFOUR','04/10/2023',''],
-    ['Ons','BOUCHAALAL','BNP CIB','07/11/2023',''],
-    ['Kévin','MONTICONE','NUMSPOT','04/12/2023',''],
-    ['Hassenne','BEN YOUSSEF','LFDJ','02/01/2024',''],
-    ['Charles','NGASSAM','BETCLIC','08/01/2024',''],
-    ['Pierre','SZUWKARSKI','NUMSPOT','26/02/2024',''],
-    ['François','FREDERIC','CARREFOUR','15/04/2024',''],
-    ['Nicolas','VIDEAU','BANQUE DE FRANCE','02/09/2024',''],
-    ['Samir','CHOUCHANI','BOLLORÉ','17/09/2024',''],
-    ['Mohamed','BENAIDA','HITACHI','18/11/2024',''],
-    ['Azer','TROUDI','TF1','06/01/2025',''],
-    ['Jawad','MOHAMMAD','LFDJ','09/01/2025',''],
-    ['Samantha','ROCCA','DIOR','10/02/2025',''],
-    ['Sania','MOHIA','ALMAVIVA SANTÉ','12/02/2025',''],
-    ['Julien','BROUSSE','DIOR','17/02/2025',''],
-    ['Damien','ALLAIN','DIOR','17/02/2025',''],
-    ['Wadii','BASMI','CARREFOUR','24/02/2025',''],
-    ['Guillaume','CHAUSSERON','REBIN','03/03/2025',''],
-    ['Wicem','MOKNI','NEOBRAIN','10/03/2025',''],
-    ['Alexandre','HISBOE','SANOFI','07/04/2025',''],
-    ['Abdelhafid','HAFIDI','SAINT-GOBAIN','05/05/2025',''],
-    ['Rudy','CATOIRE','ALMAVIVA SANTÉ','14/05/2025',''],
-    ["Cellé","N'DIAYE",'ALMAVIVA SANTÉ','22/05/2025',''],
-    ['Hedi','MELLEKH','LEGALPLACE','23/06/2025',''],
-    ['Amani','JERBI','ACCOR','23/06/2025',''],
-    ['Evan','SENDE','ACCOR','07/07/2025',''],
-    ['Amine','BENSLIMANE','MANUFACTURES DE MODE','21/07/2025',''],
-    ['Lyes','HAMRANI','BNP ITG','02/09/2025',''],
-    ['Farouk','EL HAMDI','BNP ITG','02/09/2025',''],
-    ['Mohamed','CHAROUEL','TF1','03/09/2025',''],
-    ['Haja','RALITERA','TF1','17/09/2025',''],
-    ['Arezki','SID ALI','ACCOR','29/09/2025',''],
-    ['Mohsan','BUTT','SAINT-GOBAIN','2025',''],
-    ['Ajmirulla','BUSGEETH','ACCOR','05/01/2026',''],
-    ['Pascal','ORFILA','COMPAGNIE DES ALPES','06/01/2026',''],
-    ['Jeremy','CHANTEPERDRIX','SANOFI','07/04/2026',''],
-    ['Wladimir','COUCHI','TF1','2026',''],
-    ['Yasmine','LARISSA YE','ALMAVIVA SANTÉ','2026','']
+    ['Illiasse','RIFKI','Immortal Game','11/2022'],['Jordane','HUY','Kering','11/2022'],
+    ['Elyes','DEROUICHE','FDJ','01/2023'],['Soufien','MHELHALI','Emeria','03/2023'],['Mouadh','BAHA','Blank','03/2023'],['Rodolphe','STOCLIN','Frak','03/2023'],['Arnaud','PRADEILLES','TF1','04/2023'],['Marc','GOSSELIN','Betclic','05/2023'],['Malek','REZGUI','Dior','05/2023'],['Frédéric','PFISTERER','Carrefour','06/2023'],['Marouane','FARIS','Dior','08/2023'],['Abed','HADJ','TheFork','08/2023'],['Alexandre','DAVID','Carrefour','10/2023'],['Ons','BOUCHAALAL','BNP CIB','11/2023'],['Kévin','MONTICONE','NumSpot','12/2023'],
+    ['Hassenne','BEN YOUSSEF','FDJ','01/2024'],['Charles','NGASSAM','Betclic','01/2024'],['Pierre','SZUWKARSKI','NumSpot','02/2024'],['François','FREDERIC','Carrefour','04/2024'],['Nicolas','VIDEAU','Banque de France','09/2024'],['Samir','CHOUCHANI','Bolloré','09/2024'],['Mohamed','BENAIDA','Hitachi','11/2024'],
+    ['Azer','TROUDI','TF1','01/2025'],['Jawad','MOHAMMAD','FDJ','01/2025'],['Samantha','ROCCA','Dior','02/2025'],['Sania','MOHIA','Almaviva Santé','02/2025'],['Julien','BROUSSE','Dior','02/2025'],['Damien','ALLAIN','Dior','02/2025'],['Wadii','BASMI','Carrefour','02/2025'],['Guillaume','CHAUSSERON','Rebin','03/2025'],['Wicem','MOKNI','Neobrain','03/2025'],['Alexandre','HISBOE','Sanofi','04/2025'],['Abdelhafid','HAFIDI','Saint-Gobain','05/2025'],['Rudy','CATOIRE','Almaviva Santé','05/2025'],["Cellé","N'DIAYE",'Almaviva Santé','05/2025'],['Hedi','MELLEKH','LegalPlace','06/2025'],['Amani','JERBI','Accor','06/2025'],['Evan','SENDE','Accor','07/2025'],['Amine','BENSLIMANE','Manufactures de Mode','07/2025'],['Lyes','HAMRANI','BNP ITG','09/2025'],['Farouk','EL HAMDI','BNP ITG','09/2025'],['Mohamed','CHAROUEL','TF1','09/2025'],['Haja','RALITERA','TF1','09/2025'],['Arezki','SID ALI','Accor','09/2025'],['Mohsan','BUTT','Saint-Gobain','2025'],
+    ['Ajmirulla','BUSGEETH','Accor','01/2026'],['Pascal','ORFILA','Compagnie des Alpes','01/2026'],['Jeremy','CHANTEPERDRIX','Sanofi','04/2026'],['Wladimir','COUCHI','TF1','2026'],['Yasmine','LARISSA YE','Almaviva Santé','2026']
   ];
-  // true = noms complets. Par défaut : prénom + initiale (personnes réelles, page publique)
-  var FULL_NAMES=false;
-  var MONTHS=['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
-  var R=D.map(function(a,i){
-    var p=a[3].split('/'),y=p.length===3?p[2]:a[3];
-    return {f:a[0],l:a[1],c:a[2],d:a[3],r:a[4],y:y,
-      when:p.length===3?(MONTHS[+p[1]-1]+' '+p[2]):('courant '+a[3]),
-      name:FULL_NAMES?(a[0]+' '+a[1]):(a[0]+' '+a[1].charAt(0)+'.')};
+  var FULL_NAMES=false; // true = noms complets
+  var M=['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
+  var R=D.map(function(a){var p=a[3].split('/'),y=p.length>1?p[1]:p[0];
+    return {n:FULL_NAMES?a[0]+' '+a[1]:a[0]+' '+a[1].charAt(0)+'.',c:a[2],y:y,w:p.length>1?M[+p[0]-1]+' '+y:'courant '+y}}).reverse();
+  var dlg=document.getElementById('rec'),rl=document.getElementById('rl'),yrs=document.getElementById('yrs'),cur='all';
+  ['all','2026','2025','2024','2023','2022'].forEach(function(y){
+    var n=y==='all'?R.length:R.filter(function(r){return r.y===y}).length,b=document.createElement('button');
+    b.className='yb'+(y==='all'?' on':'');b.textContent=(y==='all'?'Tous':y)+' · '+n;
+    b.onclick=function(){cur=y;[].forEach.call(yrs.children,function(x){x.classList.toggle('on',x===b)});draw()};yrs.appendChild(b);
   });
-  var COLORS=['#FF5722','#3B82F6','#10B981','#8B5CF6','#F59E0B','#EC4899','#14B8A6','#6366F1'];
-  function hue(s){var h=0;for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))>>>0;return COLORS[h%COLORS.length]}
-  function pretty(c){return c.toLowerCase().replace(/(^|[\s\-'])(\S)/g,function(m,a,b){return a+b.toUpperCase()}).replace('Tf1','TF1').replace('Lfdj','LFDJ').replace('Bnp Cib','BNP CIB').replace('Bnp Itg','BNP ITG').replace('Thefork','TheFork').replace(/^Bnp$/,'BNP').replace(' De ',' de ').replace(' Des ',' des ')}
+  function draw(){rl.innerHTML='';R.filter(function(r){return cur==='all'||r.y===cur}).forEach(function(r){
+    var d=document.createElement('div');d.className='r';d.innerHTML='<b></b><em></em><span></span>';
+    d.children[0].textContent=r.n;d.children[1].textContent=r.c;d.children[2].textContent=r.w;rl.appendChild(d)})}
+  draw();
+  document.getElementById('openRec').onclick=function(){dlg.showModal()};
+  document.getElementById('closeRec').onclick=function(){dlg.close()};
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
 
-  /* ---------- track record ---------- */
-  var st={y:'all',c:null,q:''};
-  var years=['all','2022','2023','2024','2025','2026'];
-  var yEl=document.getElementById('years');
-  years.forEach(function(y){
-    var n=y==='all'?R.length:R.filter(function(r){return r.y===y}).length;
-    var b=document.createElement('button');b.className='yb'+(y==='all'?' on':'');b.dataset.y=y;
-    b.innerHTML=(y==='all'?'Tous':y)+'<small>'+n+'</small>';
-    b.onclick=function(){st.y=y;[].forEach.call(yEl.children,function(x){x.classList.toggle('on',x.dataset.y===y)});render()};
-    yEl.appendChild(b);
-  });
-  var counts={};R.forEach(function(r){var k=r.c.replace(/ (CIB|ITG)$/,'');counts[k]=(counts[k]||0)+1});
-  var clients=Object.keys(counts).sort(function(a,b){return counts[b]-counts[a]||a.localeCompare(b)});
-  var top=clients.slice(0,9),max=counts[clients[0]];
-  var bEl=document.getElementById('bars');
-  top.forEach(function(c){
-    var b=document.createElement('button');b.className='bar';b.dataset.c=c;
-    b.innerHTML='<span>'+pretty(c)+'</span><span class="track"><span class="fill" data-w="'+(counts[c]/max*100)+'"></span></span><span class="c">'+counts[c]+'</span>';
-    b.onclick=function(){st.c=st.c===c?null:c;[].forEach.call(bEl.children,function(x){x.classList.toggle('on',x.dataset.c===st.c)});render()};
-    bEl.appendChild(b);
-  });
-  var rest=document.createElement('div');rest.className='tag';rest.style.marginTop='10px';
-  rest.textContent='+ '+(clients.length-top.length)+' autres : '+clients.slice(top.length).map(pretty).join(', ');
-  bEl.appendChild(rest);
-  var mq=document.getElementById('mq'),names=clients.map(pretty);
-  mq.innerHTML=names.concat(names).map(function(n){return '<span>'+n+'</span>'}).join('');
-
-  var lEl=document.getElementById('list'),cEl=document.getElementById('count');
-  function render(){
-    var q=st.q.toLowerCase();
-    var f=R.filter(function(r){
-      return (st.y==='all'||r.y===st.y)&&(!st.c||r.c.indexOf(st.c)===0)&&(!q||(r.name+' '+r.c+' '+r.r+' '+r.y).toLowerCase().indexOf(q)>=0);
-    }).reverse();
-    lEl.innerHTML=f.length?'':'<div class="empty">Aucun résultat. Pas encore&nbsp;!</div>';
-    f.forEach(function(r,i){
-      var d=document.createElement('div');d.className='rec';d.style.animationDelay=Math.min(i*25,400)+'ms';
-      d.innerHTML='<div class="av" style="background:'+hue(r.f+r.l)+'">'+r.f.charAt(0)+r.l.charAt(0)+'</div>'+
-        '<div><div class="nm"></div><div class="rl"></div></div>'+
-        '<div class="cl"><b></b><div>'+r.when+'</div></div>';
-      d.querySelector('.nm').textContent=r.name;
-      d.querySelector('.rl').textContent=r.r||'Profil IT';
-      d.querySelector('.cl b').textContent=pretty(r.c);
-      lEl.appendChild(d);
-    });
-    cEl.textContent=f.length+' / '+R.length+' recrutements';
-  }
-  document.getElementById('q').addEventListener('input',function(e){st.q=e.target.value.trim();render()});
-  render();
-  document.getElementById('jsonTotal').textContent=R.length;
-
-  /* ---------- rotating word ---------- */
-  var words=['poste','endroit','moment','table','projet'],wi=0,rot=document.getElementById('rot');
-  setInterval(function(){wi=(wi+1)%words.length;rot.innerHTML='<span>'+words[wi]+'</span>'},2200);
-
-  /* ---------- nav + reveal + counters ---------- */
-  var nav=document.getElementById('nav');
-  addEventListener('scroll',function(){nav.classList.toggle('solid',scrollY>20)},{passive:true});
-  function count(el){
-    var to=parseFloat(el.dataset.count),dec=+(el.dataset.dec||0),pre=el.dataset.prefix||'',t0=null;
-    function step(t){t0=t0||t;var p=Math.min((t-t0)/1400,1),e=1-Math.pow(1-p,3),v=to*e;
-      el.textContent=pre+(dec?v.toFixed(dec).replace('.',','):Math.round(v).toLocaleString('fr-FR'));
-      if(p<1)requestAnimationFrame(step)}
-    requestAnimationFrame(step);
-  }
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){
-    if(!e.isIntersecting)return;
-    e.target.classList.add('in');
-    e.target.querySelectorAll('[data-count]').forEach(function(c){if(!c.dataset.done){c.dataset.done=1;count(c)}});
-    e.target.querySelectorAll('.fill').forEach(function(f){f.style.width=f.dataset.w+'%'});
-    io.unobserve(e.target);
-  })},{threshold:.15});
-  document.querySelectorAll('.rv,.kpis').forEach(function(el){io.observe(el)});
-
-  /* ---------- theme ---------- */
   var root=document.documentElement;
-  try{var saved=localStorage.getItem('cs-theme');if(saved)root.dataset.theme=saved}catch(e){}
-  document.getElementById('themeBtn').onclick=function(){
+  try{var s=localStorage.getItem('cs-theme');if(s)root.dataset.theme=s}catch(e){}
+  document.getElementById('theme').onclick=function(){
     var dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
-    root.dataset.theme=dark?'light':'dark';
-    try{localStorage.setItem('cs-theme',root.dataset.theme)}catch(e){}
+    root.dataset.theme=dark?'light':'dark';try{localStorage.setItem('cs-theme',root.dataset.theme)}catch(e){}
   };
-
-  /* ---------- spote vote demo ---------- */
-  var voting=false;
-  document.getElementById('vote').onclick=function(){
-    if(voting)return;voting=true;
-    var cards=[].slice.call(document.querySelectorAll('.pc')),btn=this,plan=[2,1,0,0,2,0],k=0;
-    cards.forEach(function(c){c.classList.remove('win');c.dataset.v=0;c.querySelector('.vt').textContent='0'});
-    btn.textContent='Vote en cours…';
-    var iv=setInterval(function(){
-      var c=cards[plan[k]];c.dataset.v=+c.dataset.v+1;c.querySelector('.vt').textContent=c.dataset.v+' ♥';
-      if(++k>=plan.length){clearInterval(iv);cards[0].classList.add('win');btn.textContent='Rejouer le vote';voting=false}
-    },420);
-  };
-
-  /* ---------- copy mail ---------- */
-  var mail=document.getElementById('mail');
-  mail.onclick=function(){
-    var a='clementseuron@gmail.com';
-    function ok(){mail.classList.add('done');setTimeout(function(){mail.classList.remove('done')},1600)}
-    if(navigator.clipboard)navigator.clipboard.writeText(a).then(ok,function(){location.href='mailto:'+a});else location.href='mailto:'+a;
-  };
-
-  /* ---------- terminal ---------- */
-  var term=document.getElementById('term'),out=document.getElementById('tout'),inp=document.getElementById('tin'),hist=[],hi=0;
-  function line(t,c){var d=document.createElement('div');if(c)d.className=c;d.textContent=t;out.appendChild(d);out.scrollTop=out.scrollHeight}
-  var by={};R.forEach(function(r){by[r.y]=(by[r.y]||0)+1});
-  var CMD={
-    help:function(){line('commandes : whoami · stats · upfast · spote · nextsourcia · clients · recrutements [année] · contact · theme · clear · exit','o-bl')},
-    whoami:function(){line('Clément Seuron — Tech Recruiter & fondateur de Spote. Paris.','o-ok');line('Mettre les bonnes personnes au bon endroit.')},
-    stats:function(){line('recrutements    '+R.length,'o-y');Object.keys(by).sort().forEach(function(y){line('  '+y+'          '+'█'.repeat(by[y])+' '+by[y])});line('ca_2025         3,9 M€','o-y');line('spote_users     499','o-br')},
-    upfast:function(){line('<UPFAST/> 2022 → 2026 · Tech Recruiter → Référent TA → associé','o-bl')},
-    spote:function(){line('Spote · « Moins de débats. Une décision. » → https://spote.co','o-br')},
-    nextsourcia:function(){line('nextSourcia · 2021 → 2022 · là où tout a commencé','o-ok')},
-    clients:function(){line(clients.map(function(c){return pretty(c)+' ('+counts[c]+')'}).join(' · '))},
-    recrutements:function(a){var f=R.filter(function(r){return !a||r.y===a});f.forEach(function(r){line(r.y+'  '+r.name.padEnd(22)+pretty(r.c))});line(f.length+' résultat(s)','o-mu')},
-    contact:function(){line('clementseuron@gmail.com · linkedin.com/in/clément-seuron-8054441b0','o-ok')},
-    theme:function(){document.getElementById('themeBtn').click();line('thème changé','o-mu')},
-    clear:function(){out.innerHTML=''},
-    exit:function(){closeT()},
-    sudo:function(){line('Bien essayé. Embauche-moi plutôt.','o-br')}
-  };
-  function openT(){term.classList.add('open');if(!out.childElementCount){line('CLEMENT SEURON // terminal','o-br');line("tape 'help' pour la liste des commandes",'o-mu');line('')}setTimeout(function(){inp.focus()},50)}
-  function closeT(){term.classList.remove('open')}
-  document.getElementById('openTerm').onclick=openT;
-  document.getElementById('closeTerm').onclick=closeT;
-  term.addEventListener('click',function(e){if(e.target===term)closeT()});
-  inp.addEventListener('keydown',function(e){
-    if(e.key==='Enter'){var v=inp.value.trim();inp.value='';line('❯ '+v,'o-mu');if(!v)return;hist.push(v);hi=hist.length;
-      var p=v.split(/\s+/),f=CMD[p[0].toLowerCase()];f?f(p[1]):line('commande inconnue : '+p[0]+" (essaie 'help')",'o-br')}
-    else if(e.key==='ArrowUp'){if(hi>0){hi--;inp.value=hist[hi]}e.preventDefault()}
-    else if(e.key==='ArrowDown'){if(hi<hist.length-1){hi++;inp.value=hist[hi]}else{hi=hist.length;inp.value=''}}
-  });
-  var K=['ArrowUp','ArrowUp','ArrowDown','ArrowDown','ArrowLeft','ArrowRight','ArrowLeft','ArrowRight','b','a'],ks=[];
-  addEventListener('keydown',function(e){
-    if(e.key==='Escape')closeT();
-    ks.push(e.key.length===1?e.key.toLowerCase():e.key);if(ks.length>10)ks.shift();
-    if(ks.join()===K.join())openT();
-  });
 })();
 </script>
 </body>
