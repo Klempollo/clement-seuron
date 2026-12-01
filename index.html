@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Clément Seuron</title>
-<meta name="description" content="Clément Seuron — Fondateur de Spote et Tech Recruiter. 65 recrutements tech et produit, du développeur au C-level, chez TF1, Dior, Sanofi, BNP, Accor…">
+<meta name="description" content="Clément Seuron — Tech Recruiter de bout en bout et fondateur de Spote. 65 recrutements tech et produit, jusqu'au C-level, chez TF1, Dior, Sanofi, BNP, Accor…">
 <meta name="theme-color" content="#FAFAF7">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Clément Seuron — Fondateur de Spote · Tech Recruiter">
-<meta property="og:description" content="Mettre les bonnes personnes au bon endroit. 65 recrutements tech et produit, une app en ligne sur iOS, Android et web.">
+<meta property="og:title" content="Clément Seuron — Tech Recruiter · Fondateur de Spote">
+<meta property="og:description" content="65 recrutements tech et produit jusqu'au C-level · une app lancée sur iPhone, Android et web. CV en français et en anglais.">
 <meta property="og:image" content="https://klempollo.github.io/clement-seuron/assets/clement.jpg">
 <meta property="og:url" content="https://klempollo.github.io/clement-seuron/">
 <link rel="canonical" href="https://klempollo.github.io/clement-seuron/">
@@ -16,6 +16,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>
+/* langue choisie avant l'affichage : ?lang=en, sinon choix mémorisé, sinon français */
+(function(){var l='fr';try{var q=new URLSearchParams(location.search).get('lang');var m=localStorage.getItem('cs-lang');l=(q==='en'||q==='fr')?q:(m||'fr')}catch(e){}document.documentElement.lang=l})();
+</script>
 <style>
 :root{
   --desk:#EFEEE9; --paper:#FAFAF7; --side:#F4F3EE; --ink:#14101F; --ink2:#3A3448; --mute:#6E6880; --line:#E2E0D8;
@@ -25,20 +29,24 @@
 :root[data-theme="dark"]{
   --desk:#07050D; --paper:#14101F; --side:#1B1629; --ink:#F4F1FA; --ink2:#D3CDE2; --mute:#9A93AE; --line:#2E2742; --upfast:#60A5FA; --nexts:#34D399;
 }
+html[lang="fr"] .en, html[lang="en"] .fr{display:none!important}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
 body{background:var(--desk);color:var(--ink);font-family:var(--f);font-size:13.5px;line-height:1.5;padding:32px 16px 48px;transition:background .3s,color .3s}
 a{color:inherit;text-decoration:none}
 ::selection{background:var(--spote);color:#fff}
 
-.bar{max-width:880px;margin:0 auto 14px;display:flex;justify-content:flex-end;gap:8px}
+.bar{max-width:880px;margin:0 auto 14px;display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap}
 .tb{font:600 13px var(--f);color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:transform .15s}
 .tb:hover{transform:translateY(-1px)}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;background:var(--paper);padding:3px}
+.lang button{font:700 12px var(--f);border:0;background:none;color:var(--mute);padding:5px 11px;border-radius:999px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
 
 .sheet{max-width:880px;margin:0 auto;background:var(--paper);border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.06),0 24px 60px rgba(20,16,31,.14);display:grid;grid-template-columns:270px 1fr;overflow:hidden}
 
 aside{background:var(--side);padding:30px 24px;display:flex;flex-direction:column;gap:22px;border-right:1px solid var(--line)}
-.photo{width:128px;flex:none;aspect-ratio:1/1;border-radius:22px;overflow:hidden;position:relative;box-shadow:0 0 0 4px var(--paper),0 0 0 5px var(--line)}
+.photo{width:128px;flex:none;aspect-ratio:1/1;border-radius:22px;overflow:hidden;box-shadow:0 0 0 4px var(--paper),0 0 0 5px var(--line)}
 .photo img{width:100%;height:100%;object-fit:cover;display:block}
 .h{font-weight:700;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:9px}
 .contact a{display:flex;align-items:center;gap:9px;padding:4px 0;font-weight:500;word-break:break-all;transition:color .15s}
@@ -50,7 +58,7 @@ aside{background:var(--side);padding:30px 24px;display:flex;flex-direction:colum
 .num span{display:block;font-size:11px;color:var(--mute);line-height:1.3;margin-top:4px}
 button.num{font:inherit;color:inherit;text-align:left;cursor:pointer;transition:border-color .15s}
 button.num:hover{border-color:var(--upfast)}
-button.num span u{color:var(--upfast);text-decoration:none;font-weight:600}
+button.num u{color:var(--upfast);text-decoration:none;font-weight:600}
 .lvl{display:grid;gap:5px}
 .lvl div{display:flex;justify-content:space-between;gap:8px;font-size:12.5px}
 .lvl div b{font-weight:700;white-space:nowrap}
@@ -60,27 +68,29 @@ button.num span u{color:var(--upfast);text-decoration:none;font-weight:600}
 .edu div{padding:4px 0}
 .edu b{display:block;font-weight:700;font-size:12.5px;line-height:1.3}
 .edu span{font-size:11.5px;color:var(--mute)}
+.seek{border-left:3px solid var(--spote);background:var(--paper);border-radius:4px;padding:10px 12px}
+.seek .h{margin-bottom:4px}
+.seek p{font-size:12.5px;line-height:1.45;color:var(--ink2)}
+.seek b{color:var(--ink)}
+.langs div{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;padding:2px 0}
+.langs b{font-weight:700}
+.langs span{color:var(--mute)}
 
 main{padding:34px 36px 30px}
 .top{display:flex;align-items:center;gap:22px}
 .id{min-width:0}
+.now{display:inline-flex;align-items:center;gap:7px;font-size:11.5px;font-weight:600;padding:4px 10px;border-radius:999px;border:1px solid var(--line);white-space:nowrap;margin-bottom:8px}
+.now i{width:7px;height:7px;border-radius:50%;background:var(--nexts);animation:p 2s infinite}
+@keyframes p{50%{opacity:.35}}
+h1{font-weight:800;font-size:40px;line-height:1.02;letter-spacing:-.03em}
+h1 span{color:var(--spote)}
+.title{font-size:15px;font-weight:600;margin-top:6px;color:var(--ink2);line-height:1.35}
+.pitch{margin-top:16px;font-size:14px;color:var(--ink2);max-width:580px}
+.pitch b{color:var(--ink)}
 .pills{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
 .pills div{border:1px solid var(--line);border-left:3px solid var(--c);border-radius:4px;padding:8px 10px;background:var(--paper)}
 .pills b{display:block;font-size:12.5px;font-weight:700;line-height:1.3}
 .pills span{display:block;font-size:11.5px;color:var(--mute);line-height:1.35;margin-top:2px}
-.stack{margin-top:10px;border:1px solid var(--line);border-radius:4px;padding:9px 11px;background:var(--side)}
-.stack .t{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:5px}
-.stack div.r2{display:grid;grid-template-columns:118px 1fr;gap:10px;font-size:12px;padding:2px 0}
-.stack div.r2 b{font-weight:600;color:var(--ink)}
-.stack div.r2 span{color:var(--ink2)}
-h1{font-weight:800;font-size:40px;line-height:1.02;letter-spacing:-.03em}
-h1 span{color:var(--spote)}
-.now{display:inline-flex;align-items:center;gap:7px;font-size:11.5px;font-weight:600;padding:4px 10px;border-radius:999px;border:1px solid var(--line);white-space:nowrap;margin-bottom:8px}
-.now i{width:7px;height:7px;border-radius:50%;background:var(--nexts);animation:p 2s infinite}
-@keyframes p{50%{opacity:.35}}
-.title{font-size:15px;font-weight:600;margin-top:6px;color:var(--ink2);line-height:1.35}
-.pitch{margin-top:16px;font-size:14px;color:var(--ink2);max-width:560px}
-.pitch b{color:var(--ink)}
 .sec{margin-top:24px}
 .sec>.h{display:flex;align-items:center;gap:10px}
 .sec>.h::after{content:"";flex:1;height:1px;background:var(--line)}
@@ -90,7 +100,6 @@ h1 span{color:var(--spote)}
 .logo{width:52px;height:52px;border-radius:14px;overflow:hidden;display:grid;place-items:center;border:1px solid var(--line);background:#fff}
 .logo img{width:100%;height:100%;object-fit:cover}
 .logo.up img{object-fit:contain}
-.logo.ns{background:linear-gradient(140deg,#0E9F6E,#0B6E8C);color:#fff;font-weight:800;font-size:18px;letter-spacing:-.04em;border:0}
 .jh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
 .jh h3{font-weight:800;font-size:19px;letter-spacing:-.015em}
 .jh h3 a{border-bottom:2px solid transparent;transition:border-color .15s}
@@ -112,6 +121,12 @@ li b{color:var(--ink);font-weight:700}
 .lk:hover{border-color:var(--c,var(--ink));transform:translateY(-1px)}
 .lk svg{width:14px;height:14px}
 .lk.dark{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.lk.blue{background:var(--upfast);color:#fff;border-color:var(--upfast)}
+.stack{margin-top:10px;border:1px solid var(--line);border-radius:4px;padding:9px 11px;background:var(--side)}
+.stack .t{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:5px}
+.stack .r2{display:grid;grid-template-columns:118px 1fr;gap:10px;font-size:12px;padding:2px 0}
+.stack .r2 b{font-weight:600;color:var(--ink)}
+.stack .r2 span{color:var(--ink2)}
 .clients{font-size:12px;color:var(--mute);margin-top:8px}
 .clients b{color:var(--ink2);font-weight:600}
 .foot{margin-top:18px;padding-top:12px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;font-size:11.5px;color:var(--mute);flex-wrap:wrap}
@@ -138,30 +153,33 @@ dialog::backdrop{background:rgba(20,16,31,.55);backdrop-filter:blur(4px)}
   .bar{padding:0 16px}
   .sheet{grid-template-columns:1fr;border-radius:0}
   .pills{grid-template-columns:1fr}
-  .stack div.r2{grid-template-columns:1fr;gap:0;padding:3px 0}
+  .stack .r2{grid-template-columns:1fr;gap:0;padding:3px 0}
   aside{order:2;border-right:0;border-top:1px solid var(--line);padding:24px 16px}
   main{padding:24px 16px}
   .photo{width:92px;border-radius:18px}
   .top{gap:14px;align-items:flex-start}
   h1{font-size:30px}
 }
-@media screen and (max-width:420px){.job{grid-template-columns:40px 1fr;gap:10px}.logo{width:40px;height:40px;border-radius:11px}.logo.ns{font-size:14px}}
+@media screen and (max-width:420px){.job{grid-template-columns:40px 1fr;gap:10px}.logo{width:40px;height:40px;border-radius:11px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media print{
   @page{size:A4;margin:0}
-  :root,:root[data-theme="dark"]{--desk:#fff;--paper:#fff;--side:#F1EDE4;--ink:#14101F;--ink2:#3A3448;--mute:#6E6880;--line:#DDD7CA;--upfast:#2563EB;--nexts:#0E9F6E}
+  :root,:root[data-theme="dark"]{--desk:#fff;--paper:#fff;--side:#F4F3EE;--ink:#14101F;--ink2:#3A3448;--mute:#6E6880;--line:#E2E0D8;--upfast:#2563EB;--nexts:#0E9F6E}
   body{padding:0;font-size:9.6px;line-height:1.42;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .bar,dialog{display:none!important}
   .sheet{max-width:none;width:210mm;height:297mm;box-shadow:none;border-radius:0;grid-template-columns:60mm 1fr}
-  aside{padding:7mm 5.5mm;gap:3.6mm}
-  .photo{width:30mm;border-radius:14px}.top{gap:5mm}.pills{margin-top:2.5mm;gap:2mm}.pills div{padding:1.5mm 2.5mm}.pills b{font-size:9.6px}.pills span{font-size:8.6px}.stack{padding:1.8mm 2.5mm;margin-top:2mm}.stack div.r2{font-size:8.9px;grid-template-columns:24mm 1fr;padding:0}.stack .t{font-size:8.4px;margin-bottom:1mm}
+  aside{padding:7mm 5.5mm;gap:3.4mm}
   main{padding:8mm 7.5mm 5mm}
+  .photo{width:30mm;border-radius:14px}.top{gap:5mm}
   h1{font-size:28px}.title{font-size:12.5px;margin-top:5px}.pitch{font-size:10px;margin-top:3mm}
-  .sec{margin-top:3.5mm}.job{padding:2.6mm 0;grid-template-columns:36px 1fr;gap:10px}.logo{width:36px;height:36px;border-radius:10px}
+  .pills{margin-top:2.5mm;gap:2mm}.pills div{padding:1.5mm 2.5mm}.pills b{font-size:9.6px}.pills span{font-size:8.6px}
+  .sec{margin-top:3.5mm}.job{padding:2.4mm 0;grid-template-columns:36px 1fr;gap:10px}.logo{width:36px;height:36px;border-radius:10px}
   .jh h3{font-size:14px}.role{font-size:10.5px}.ctx,.when,.steps div,.clients{font-size:9.4px}
-  .num b{font-size:17px}.num{padding:6px 8px}.num span,.tags span,.edu span{font-size:8.6px}.lvl div,.edu b{font-size:9.4px}
+  .stack{padding:1.8mm 2.5mm;margin-top:2mm}.stack .r2{font-size:8.9px;grid-template-columns:24mm 1fr;padding:0}.stack .t{font-size:8.4px;margin-bottom:1mm}
+  .num b{font-size:17px}.num{padding:6px 8px}.num span,.tags span,.edu span{font-size:8.6px}.lvl div,.edu b,.langs div{font-size:9.4px}
   .tags span{padding:1px 6px}.lk{padding:2px 7px;font-size:9px}.lk svg{width:11px;height:11px}
   ul{gap:1px;margin-top:3px}.links{margin-top:5px}.foot{margin-top:2mm;padding-top:2mm}
+  .seek{padding:2mm 2.5mm}.seek p{font-size:9.2px}
   .now i{animation:none}
 }
 </style>
@@ -169,8 +187,12 @@ dialog::backdrop{background:rgba(20,16,31,.55);backdrop-filter:blur(4px)}
 <body>
 
 <div class="bar">
-  <button class="tb" id="theme" aria-label="Changer de thème">◐ Thème</button>
-  <button class="tb" onclick="window.print()">⤓ Télécharger en PDF</button>
+  <div class="lang" role="group" aria-label="Langue / Language">
+    <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+  <button class="tb" id="theme"><span class="fr">◐ Thème</span><span class="en">◐ Theme</span></button>
+  <button class="tb" onclick="window.print()"><span class="fr">⤓ Télécharger en PDF</span><span class="en">⤓ Download PDF</span></button>
 </div>
 
 <article class="sheet">
@@ -179,182 +201,243 @@ dialog::backdrop{background:rgba(20,16,31,.55);backdrop-filter:blur(4px)}
     <div class="contact">
       <div class="h">Contact</div>
       <a href="mailto:clementseuron@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>clementseuron@gmail.com</a>
+      <a href="tel:+33610097153"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span class="fr">06 10 09 71 53</span><span class="en">+33 6 10 09 71 53</span></a>
       <a href="https://www.linkedin.com/in/cl%C3%A9ment-seuron-8054441b0/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
       <a href="https://spote.co" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>spote.co</a>
       <a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Paris, France</a>
     </div>
 
+    <div class="seek">
+      <div class="h"><span class="fr">Ce que je recherche</span><span class="en">Looking for</span></div>
+      <p class="fr">Une <b>start-up au produit tech first</b>, où accompagner les processus <b>de bout en bout</b>.</p>
+      <p class="en">A <b>tech-first product start-up</b> where I can own processes <b>end to end</b>.</p>
+    </div>
+
     <div>
-      <div class="h">En chiffres</div>
+      <div class="h"><span class="fr">En chiffres</span><span class="en">Key figures</span></div>
       <div class="nums">
-        <button class="num" id="openRec" aria-haspopup="dialog"><b>65</b><span>recrutements signés · <u>voir la liste</u></span></button>
-        <div class="num"><b>3,9 M€</b><span>de CA généré en 2025</span></div>
-        <div class="num"><b>27</b><span>entreprises clientes</span></div>
-        <div class="num"><b>499</b><span>utilisateurs Spote en 2 mois de communication</span></div>
+        <button class="num open-rec" aria-haspopup="dialog"><b>65</b><span><span class="fr">recrutements signés · <u>voir la liste</u></span><span class="en">hires signed · <u>see the list</u></span></span></button>
+        <div class="num"><b class="fr">3,9 M€</b><b class="en">€3.9M</b><span><span class="fr">de CA généré en 2025</span><span class="en">revenue generated in 2025</span></span></div>
+        <div class="num"><b>27</b><span><span class="fr">entreprises clientes</span><span class="en">client companies</span></span></div>
+        <div class="num"><b>499</b><span><span class="fr">utilisateurs Spote en 2 mois de communication</span><span class="en">Spote users in 2 months of marketing</span></span></div>
       </div>
     </div>
 
     <div>
-      <div class="h">Niveaux recrutés</div>
+      <div class="h"><span class="fr">Niveaux recrutés</span><span class="en">Levels hired</span></div>
       <div class="lvl">
         <div><b>C-level</b><span>CTO, CPO</span></div>
         <div><b>B-level</b><span>Head of, VP, Eng. Manager</span></div>
-        <div><b>Lead &amp; expert</b><span>Tech Lead, Architecte</span></div>
-        <div><b>Produit</b><span>PO, Proxy PO, PM</span></div>
+        <div><b>Lead &amp; expert</b><span class="fr">Tech Lead, Architecte</span><span class="en">Tech Lead, Architect</span></div>
+        <div><b class="fr">Produit</b><b class="en">Product</b><span>PO, Proxy PO, PM</span></div>
         <div><b>Tech</b><span>Dev, Data, DevOps, Cyber, ERP</span></div>
       </div>
     </div>
 
     <div>
-      <div class="h">Savoir-faire</div>
-      <div class="tags">
-        <span>Chasse de profils rares</span><span>Qualification technique</span><span>Closing</span><span>Suivi en mission</span><span>KPI recrutement</span><span>Formation d'équipe</span><span>Vision produit</span><span>Roadmap</span><span>Tests terrain</span><span>Pilotage d'agents IA</span>
+      <div class="h"><span class="fr">Savoir-faire</span><span class="en">Skills</span></div>
+      <div class="tags fr">
+        <span>Chasse de profils rares</span><span>Qualification technique</span><span>Closing</span><span>Suivi en mission</span><span>KPI recrutement</span><span>Formation d'équipe</span><span>Vision produit</span><span>Roadmap</span><span>Tests terrain</span><span>Développement assisté par IA</span>
+      </div>
+      <div class="tags en">
+        <span>Hard-to-find profile sourcing</span><span>Technical screening</span><span>Closing</span><span>Consultant follow-up</span><span>Recruiting KPIs</span><span>Team training</span><span>Product vision</span><span>Roadmap</span><span>Field testing</span><span>AI-assisted development</span>
       </div>
     </div>
 
     <div class="edu">
-      <div class="h">Formation</div>
-      <div><b>Master 2 Direction des RH</b><span>CESI École d'ingénieurs · 2022 → 2024</span></div>
-      <div><b>Licence Économie &amp; Management des RH</b><span>Université Côte d'Azur · 2021 → 2022</span></div>
-      <div><b>DUT GEA</b><span>IUT Nice Côte d'Azur · 2019 → 2021</span></div>
+      <div class="h"><span class="fr">Formation</span><span class="en">Education</span></div>
+      <div class="fr"><b>Master 2 Direction des RH</b><span>CESI École d'ingénieurs · 2022 → 2024</span></div>
+      <div class="en"><b>Master's degree in HR Management</b><span>CESI School of Engineering · 2022 → 2024</span></div>
+      <div class="fr"><b>Licence Économie &amp; Management des RH</b><span>Université Côte d'Azur · 2021 → 2022</span></div>
+      <div class="en"><b>Bachelor's in Economics &amp; HR Management</b><span>Université Côte d'Azur · 2021 → 2022</span></div>
+      <div class="fr"><b>DUT GEA</b><span>IUT Nice Côte d'Azur · 2019 → 2021</span></div>
+      <div class="en"><b>Associate degree in Business Administration</b><span>IUT Nice Côte d'Azur · 2019 → 2021</span></div>
+    </div>
+
+    <div class="langs">
+      <div class="h"><span class="fr">Langues</span><span class="en">Languages</span></div>
+      <div><b class="fr">Français</b><b class="en">French</b><span class="fr">langue maternelle</span><span class="en">native</span></div>
+      <div><b class="fr">Anglais</b><b class="en">English</b><span class="fr">professionnel</span><span class="en">professional</span></div>
     </div>
 
     <div>
-      <div class="h">Langues &amp; à côté</div>
-      <div class="tags"><span>Français natif</span><span>Anglais professionnel</span><span>Skate</span><span>Échecs</span><span>Jeux de stratégie</span></div>
+      <div class="h"><span class="fr">Divers</span><span class="en">Interests</span></div>
+      <div class="tags fr"><span>Skate</span><span>Échecs</span><span>Jeux de stratégie</span><span>Films &amp; séries</span></div>
+      <div class="tags en"><span>Skateboarding</span><span>Chess</span><span>Strategy games</span><span>Films &amp; TV series</span></div>
     </div>
   </aside>
 
   <main>
     <div class="top">
-      <div class="photo"><img src="assets/clement.jpg" alt="Portrait de Clément Seuron" width="600" height="600"></div>
+      <div class="photo"><img src="assets/clement.jpg" alt="Clément Seuron" width="600" height="600"></div>
       <div class="id">
-        <span class="now"><i></i>Fondateur de Spote · Paris</span>
+        <span class="now"><i></i><span class="fr">Fondateur de Spote · Paris</span><span class="en">Founder of Spote · Paris</span></span>
         <h1>Clément Seuron<span>.</span></h1>
-        <p class="title">Tech Recruiter de bout en bout · Talent Acquisition &amp; RH · Fondateur produit &amp; tech de Spote</p>
+        <p class="title fr">Tech Recruiter de bout en bout · Talent Acquisition &amp; RH · Fondateur produit &amp; tech de Spote</p>
+        <p class="title en">End-to-end Tech Recruiter · Talent Acquisition &amp; HR · Product &amp; tech founder of Spote</p>
       </div>
     </div>
-    <p class="pitch">Je mets les bonnes personnes au bon endroit. Recruteur tech <b>de bout en bout</b>, du sourcing au suivi en mission, avec une <b>qualification technique en autonomie</b> et un <b>Master 2 RH</b>, j'ai recruté des profils tech et produit <b>jusqu'au B- et C-level</b> pour TF1, Dior, Sanofi, BNP ou Accor. J'ai aussi <b>conçu et lancé seul une app</b> sur iPhone, Android et web : Spote.</p>
+    <p class="pitch fr">Je mets les bonnes personnes au bon endroit. Recruteur tech <b>de bout en bout</b>, du sourcing au suivi en mission, avec une <b>qualification technique en autonomie</b> et un <b>Master 2 RH</b>, j'ai recruté des profils tech et produit <b>jusqu'au B- et C-level</b> pour TF1, Dior, Sanofi, BNP ou Accor. J'ai aussi <b>conçu, développé et lancé une app</b> sur iPhone, Android et web : Spote.</p>
+    <p class="pitch en">I put the right people in the right place. An <b>end-to-end</b> tech recruiter, from sourcing to on-assignment follow-up, with <b>hands-on technical screening</b> and a <b>Master's in HR</b>, I have hired tech and product profiles <b>up to B- and C-level</b> for TF1, Dior, Sanofi, BNP and Accor. I also <b>designed, built and launched an app</b> on iPhone, Android and the web: Spote.</p>
     <div class="pills">
-      <div style="--c:var(--upfast)"><b>Recrutement tech</b><span>De bout en bout, du sourcing au suivi en mission, jusqu'au C-level</span></div>
-      <div style="--c:var(--nexts)"><b>RH</b><span>Master 2 RH, KPI, formation et intégration d'équipe</span></div>
-      <div style="--c:var(--spote)"><b>Produit &amp; tech</b><span>Une app conçue, lancée et pilotée sur 3 plateformes</span></div>
+      <div style="--c:var(--upfast)"><b class="fr">Recrutement tech</b><b class="en">Tech recruiting</b><span class="fr">De bout en bout, du sourcing au suivi en mission, jusqu'au C-level</span><span class="en">End to end, from sourcing to follow-up, up to C-level</span></div>
+      <div style="--c:var(--nexts)"><b class="fr">RH</b><b class="en">HR</b><span class="fr">Master 2 RH, KPI, formation et intégration d'équipe</span><span class="en">Master's in HR, KPIs, team training and onboarding</span></div>
+      <div style="--c:var(--spote)"><b class="fr">Produit &amp; tech</b><b class="en">Product &amp; tech</b><span class="fr">Une app conçue, développée et lancée sur 3 plateformes</span><span class="en">An app designed, built and launched on 3 platforms</span></div>
     </div>
 
     <section class="sec">
-      <div class="h">Parcours · du plus récent au premier</div>
+      <div class="h"><span class="fr">Parcours · du plus récent au premier</span><span class="en">Experience · most recent first</span></div>
 
+      <!-- SPOTE -->
       <div class="job" style="--c:var(--spote)">
-        <a class="logo" href="https://spote.co" target="_blank" rel="noopener" aria-label="Site de Spote"><img src="assets/spote.png" alt="Logo Spote"></a>
+        <a class="logo" href="https://spote.co" target="_blank" rel="noopener" aria-label="Spote"><img src="assets/spote.png" alt="Logo Spote"></a>
         <div>
-          <div class="jh"><h3><a href="https://spote.co" target="_blank" rel="noopener">Spote</a></h3><span class="when">Oct. 2023 → aujourd'hui</span></div>
-          <div class="role">Fondateur &amp; CEO</div>
-          <div class="ctx">App mobile et web · « Moins de débats. Une décision. » · Paris</div>
-          <ul>
-            <li>Créé l'app qui met un groupe d'accord sur <b>où sortir</b> : chacun donne ses envies, Spote propose 3 lieux qui conviennent à tous, le groupe vote.</li>
+          <div class="jh"><h3><a href="https://spote.co" target="_blank" rel="noopener">Spote</a></h3><span class="when"><span class="fr">Oct. 2023 → aujourd'hui</span><span class="en">Oct. 2023 → present</span></span></div>
+          <div class="role"><span class="fr">Fondateur &amp; CEO</span><span class="en">Founder &amp; CEO</span></div>
+          <div class="ctx"><span class="fr">App mobile et web · « Moins de débats. Une décision. » · Paris</span><span class="en">Mobile &amp; web app · "Less debate. One decision." · Paris</span></div>
+          <ul class="fr">
+            <li>Création de l'app qui met un groupe d'accord sur <b>où sortir</b> : chacun donne ses envies, Spote propose 3 lieux qui conviennent à tous, le groupe vote.</li>
             <li>En ligne depuis mars 2026 sur <b>iPhone, Android et web</b> : <b>499 utilisateurs</b> et <b>574 sorties</b> lancées, en 2 mois de communication réelle.</li>
-            <li>Produit conçu de A à Z : vision, règles métier, design, tests terrain, architecture et choix techniques. Le code est écrit par <b>une équipe d'agents IA que je pilote</b> et je relis chaque livraison.</li>
+            <li>Conçue et développée de A à Z : vision produit, règles métier, design, architecture, <b>développement accéléré par l'IA</b> et tests terrain.</li>
             <li>4 thèmes (restaurants, bars, activités, soirées), 537 adresses choisies à la main dans 23 villes, messagerie de groupe, 3 langues.</li>
+          </ul>
+          <ul class="en">
+            <li>Built the app that gets a group to agree on <b>where to go out</b>: everyone shares what they feel like, Spote suggests 3 places that suit all, the group votes.</li>
+            <li>Live since March 2026 on <b>iPhone, Android and the web</b>: <b>499 users</b> and <b>574 outings</b> created, in 2 months of actual marketing.</li>
+            <li>Designed and built end to end: product vision, business rules, design, architecture, <b>AI-accelerated development</b> and field testing.</li>
+            <li>4 themes (restaurants, bars, activities, nightlife), 537 hand-picked places in 23 cities, group messaging, 3 languages.</li>
           </ul>
           <div class="links" style="--c:var(--spote)">
             <a class="lk dark" href="https://apps.apple.com/fr/app/spote-o%C3%B9-sortir-entre-amis/id6761768878" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.97.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.77 1.1 1.68 2.34 2.87 2.3 1.15-.05 1.59-.75 2.98-.75 1.39 0 1.78.75 3 .72 1.24-.02 2.02-1.12 2.78-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.43-3.68zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.38-.59.68-1.1 1.77-.96 2.81 1.02.08 2.06-.52 2.69-1.3z"/></svg>App Store</a>
             <a class="lk dark" href="https://play.google.com/store/apps/details?id=com.spote.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1zm11.3 11.3 2.4 2.4-11.5 6.6 9.1-9zm3.6-3.6 2.9 1.7c.8.5.8 1.6 0 2.1l-2.9 1.7-2.6-2.6 2.6-2.9zM5.8 1.9l11.5 6.6-2.4 2.4-9.1-9z"/></svg>Google Play</a>
-            <a class="lk" href="https://app.spote.co" target="_blank" rel="noopener">Essayer sur le web ↗</a>
+            <a class="lk" href="https://app.spote.co" target="_blank" rel="noopener"><span class="fr">Essayer sur le web ↗</span><span class="en">Try it on the web ↗</span></a>
           </div>
           <div class="stack">
-            <div class="t">Environnement technique</div>
-            <div class="r2"><b>Mobile &amp; web</b><span>React Native, Expo (EAS Build, mises à jour OTA), TypeScript, React Native Web</span></div>
-            <div class="r2"><b>Back-end &amp; données</b><span>Supabase sur AWS (Francfort) : PostgreSQL, RLS, RPC, Realtime, Storage, Auth Apple et Google, 12 Edge Functions (Deno)</span></div>
-            <div class="r2"><b>APIs &amp; services</b><span>Google Places et Maps, Apple Maps, Ticketmaster, OpenAgenda, notifications push Expo</span></div>
-            <div class="r2"><b>Qualité &amp; mesure</b><span>Jest, PGlite (tests SQL), ESLint, GitHub Actions, Sentry, Aptabase</span></div>
-            <div class="r2"><b>IA &amp; outils</b><span>Claude Code (agents de dev, tests, sécurité), MCP, GitHub, Hostinger</span></div>
+            <div class="t"><span class="fr">Environnement technique</span><span class="en">Tech stack</span></div>
+            <div class="r2"><b>Mobile &amp; web</b><span class="fr">React Native, Expo (EAS Build, mises à jour OTA), TypeScript, React Native Web</span><span class="en">React Native, Expo (EAS Build, OTA updates), TypeScript, React Native Web</span></div>
+            <div class="r2"><b class="fr">Back-end &amp; données</b><b class="en">Back end &amp; data</b><span class="fr">Supabase sur AWS (Francfort) : PostgreSQL, RLS, RPC, Realtime, Storage, Auth Apple et Google, 12 Edge Functions (Deno)</span><span class="en">Supabase on AWS (Frankfurt): PostgreSQL, RLS, RPC, Realtime, Storage, Apple &amp; Google Auth, 12 Edge Functions (Deno)</span></div>
+            <div class="r2"><b>APIs &amp; services</b><span class="fr">Google Places et Maps, Apple Maps, Ticketmaster, OpenAgenda, notifications push Expo</span><span class="en">Google Places &amp; Maps, Apple Maps, Ticketmaster, OpenAgenda, Expo push notifications</span></div>
+            <div class="r2"><b class="fr">Qualité &amp; mesure</b><b class="en">Quality &amp; analytics</b><span class="fr">Jest, PGlite (tests SQL), ESLint, GitHub Actions, Sentry, Aptabase</span><span class="en">Jest, PGlite (SQL tests), ESLint, GitHub Actions, Sentry, Aptabase</span></div>
+            <div class="r2"><b class="fr">IA &amp; outils</b><b class="en">AI &amp; tooling</b><span class="fr">Claude Code et MCP (développement, tests et revue de sécurité), GitHub, Hostinger</span><span class="en">Claude Code &amp; MCP (development, testing, security review), GitHub, Hostinger</span></div>
           </div>
         </div>
       </div>
 
+      <!-- UPFAST -->
       <div class="job" style="--c:var(--upfast)">
-        <a class="logo up" href="https://upfast.io" target="_blank" rel="noopener" aria-label="Site d'Upfast"><img src="assets/upfast-mark.png" alt="Logo Upfast"></a>
+        <a class="logo up" href="https://upfast.io" target="_blank" rel="noopener" aria-label="Upfast"><img src="assets/upfast-mark.png" alt="Logo Upfast"></a>
         <div>
-          <div class="jh"><h3><a href="https://upfast.io" target="_blank" rel="noopener">Upfast</a></h3><span class="when">Oct. 2022 → déc. 2026</span></div>
-          <div class="role">Associé · Référent Talent Acquisition tech &amp; produit</div>
-          <div class="ctx">Cabinet de chasse spécialisé tech · Paris</div>
+          <div class="jh"><h3><a href="https://upfast.io" target="_blank" rel="noopener">Upfast</a></h3><span class="when"><span class="fr">Oct. 2022 → déc. 2026</span><span class="en">Oct. 2022 → Dec. 2026</span></span></div>
+          <div class="role"><span class="fr">Associé · Référent Talent Acquisition tech &amp; produit</span><span class="en">Partner · Lead Talent Acquisition, tech &amp; product</span></div>
+          <div class="ctx"><span class="fr">Cabinet de chasse spécialisé tech · Paris</span><span class="en">Tech headhunting firm · Paris</span></div>
           <div class="steps">
-            <div><b>Associé</b><span>2025 → 2026</span></div>
-            <div><b>Référent Talent Acquisition IT</b><span>2024 → 2026</span></div>
-            <div><b>Tech Recruiter, en alternance</b><span>2022 → 2024</span></div>
+            <div><b class="fr">Associé</b><b class="en">Partner</b><span>2025 → 2026</span></div>
+            <div><b class="fr">Référent Talent Acquisition IT</b><b class="en">Lead Talent Acquisition IT</b><span>2024 → 2026</span></div>
+            <div><b class="fr">Tech Recruiter, en alternance</b><b class="en">Tech Recruiter, work-study</b><span>2022 → 2024</span></div>
           </div>
-          <ul>
+          <ul class="fr">
             <li><b>65 recrutements</b> signés, dont 32 en 2025, et <b>3,9 M€ de CA</b> généré en 2025.</li>
             <li>Recrutement de profils <b>tech et produit jusqu'au B- et C-level</b> : CTO, Head of, Engineering Manager, Tech Lead, Architecte, Product Owner.</li>
             <li>Grands comptes développés par les candidats placés : <b>12 recrutements chez TF1 et Dior</b>, comptes Accor, Sanofi, Saint-Gobain.</li>
             <li>Formation et intégration des nouvelles recrues, masterclass tech internes, objectifs KPI et reporting de l'équipe, administration de BoondManager, fiches méthode IA.</li>
           </ul>
-          <div class="clients"><b>Clients :</b> TF1 · Dior · Sanofi · BNP Paribas · Accor · Saint-Gobain · Carrefour · FDJ · Betclic · Kering · TheFork · Banque de France · Gecina…</div>
+          <ul class="en">
+            <li><b>65 hires</b> signed, 32 of them in 2025, and <b>€3.9M in revenue</b> generated in 2025.</li>
+            <li>Hiring of <b>tech and product profiles up to B- and C-level</b>: CTO, Head of, Engineering Manager, Tech Lead, Architect, Product Owner.</li>
+            <li>Key accounts grown through placed candidates: <b>12 hires at TF1 and Dior</b>, plus Accor, Sanofi and Saint-Gobain.</li>
+            <li>Trained and onboarded new recruiters, ran internal tech masterclasses, set team KPIs and reporting, administered BoondManager, wrote AI playbooks.</li>
+          </ul>
+          <div class="links" style="--c:var(--upfast)">
+            <a class="lk blue open-rec" href="https://klempollo.github.io/clement-seuron/#recrutements"><span class="fr">Voir les 65 profils recrutés →</span><span class="en">See all 65 hires →</span></a>
+          </div>
+          <div class="clients"><b class="fr">Clients :</b><b class="en">Clients:</b> TF1 · Dior · Sanofi · BNP Paribas · Accor · Saint-Gobain · Carrefour · FDJ · Betclic · Kering · TheFork · Banque de France · Gecina…</div>
         </div>
       </div>
 
+      <!-- NEXTSOURCIA -->
       <div class="job" style="--c:var(--nexts)">
-        <a class="logo" href="https://www.nextsourcia.com" target="_blank" rel="noopener" aria-label="Site de nextSourcia"><img src="assets/nextsourcia.png" alt="Logo nextSourcia"></a>
+        <a class="logo" href="https://www.nextsourcia.com" target="_blank" rel="noopener" aria-label="nextSourcia"><img src="assets/nextsourcia.png" alt="Logo nextSourcia"></a>
         <div>
-          <div class="jh"><h3><a href="https://www.nextsourcia.com" target="_blank" rel="noopener">nextSourcia</a></h3><span class="when">Juil. 2021 → sept. 2022</span></div>
+          <div class="jh"><h3><a href="https://www.nextsourcia.com" target="_blank" rel="noopener">nextSourcia</a></h3><span class="when"><span class="fr">Juil. 2021 → sept. 2022</span><span class="en">Jul. 2021 → Sep. 2022</span></span></div>
           <div class="role">Talent Acquisition IT</div>
-          <div class="ctx">ESN spécialisée en infogérance · Valbonne, Sophia Antipolis · en parallèle de ma licence RH</div>
-          <ul>
+          <div class="ctx"><span class="fr">ESN spécialisée en infogérance · Valbonne, Sophia Antipolis · en parallèle de ma licence RH</span><span class="en">IT managed-services firm · Valbonne, Sophia Antipolis · alongside my HR degree</span></div>
+          <ul class="fr">
             <li>Gestion du <b>cycle de recrutement complet</b>, du sourcing à l'intégration du consultant chez le client.</li>
             <li>Sourcing et pré-qualification de profils <b>cloud, systèmes, réseau et DevOps</b>, ainsi que de directeurs et chefs de projet.</li>
             <li>Clients dans la <b>banque, l'assurance, l'industrie, l'agroalimentaire et le e-commerce</b>.</li>
             <li>Suivi des recrutements et propositions d'amélioration des process RH : la base de la méthode déployée ensuite chez Upfast.</li>
           </ul>
+          <ul class="en">
+            <li>Ran the <b>full recruiting cycle</b>, from sourcing to the consultant's onboarding at the client.</li>
+            <li>Sourced and screened <b>cloud, systems, network and DevOps</b> profiles, as well as project directors and managers.</li>
+            <li>Clients in <b>banking, insurance, industry, food and e-commerce</b>.</li>
+            <li>Tracked hiring and proposed HR process improvements: the groundwork for the method I later rolled out at Upfast.</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <div class="foot"><span>Mis à jour en décembre 2026</span><a href="https://klempollo.github.io/clement-seuron/"><b>klempollo.github.io/clement-seuron</b></a></div>
+    <div class="foot"><span class="fr">Mis à jour en décembre 2026</span><span class="en">Updated December 2026</span><a href="https://klempollo.github.io/clement-seuron/"><b>klempollo.github.io/clement-seuron</b></a></div>
   </main>
 </article>
 
 <dialog id="rec" aria-labelledby="recTitle">
   <div class="dh">
-    <h2 id="recTitle">65 recrutements signés</h2>
-    <p>Chez Upfast, de 2022 à 2026. Noms abrégés par discrétion.</p>
+    <h2 id="recTitle"><span class="fr">65 recrutements signés</span><span class="en">65 hires signed</span></h2>
+    <p><span class="fr">Chez Upfast, de 2022 à 2026. Noms abrégés par discrétion.</span><span class="en">At Upfast, 2022 to 2026. Names shortened for privacy.</span></p>
     <div class="yrs" id="yrs"></div>
-    <button class="x" id="closeRec" aria-label="Fermer">✕</button>
+    <button class="x" id="closeRec" aria-label="Fermer / Close">✕</button>
   </div>
   <div class="rl" id="rl"></div>
 </dialog>
 
 <script>
 (function(){
+  // [prénom, nom, client, date de démarrage MM/AAAA ou AAAA]
   var D=[
     ['Illiasse','RIFKI','Immortal Game','11/2022'],['Jordane','HUY','Kering','11/2022'],
     ['Elyes','DEROUICHE','FDJ','01/2023'],['Soufien','MHELHALI','Emeria','03/2023'],['Mouadh','BAHA','Blank','03/2023'],['Rodolphe','STOCLIN','Frak','03/2023'],['Arnaud','PRADEILLES','TF1','04/2023'],['Marc','GOSSELIN','Betclic','05/2023'],['Jean-Baptiste','CADOT','BNP CIB','05/2023'],['Malek','REZGUI','Dior','05/2023'],['Frédéric','PFISTERER','Carrefour','06/2023'],['Marouane','FARIS','Dior','08/2023'],['Abed','HADJ','TheFork','08/2023'],['Alexandre','DAVID','Carrefour','10/2023'],['Ons','BOUCHAALA','BNP CIB','11/2023'],['Mathieu','BATAILLER','TF1','11/2023'],['Kévin','MONTICONE','NumSpot','12/2023'],
     ['Hassenne','BEN YOUSSEF','FDJ','01/2024'],['Charles','NGASSAM','Betclic','01/2024'],['Pierre','SZUWKARSKI','NumSpot','02/2024'],['François','FREDERIC','Carrefour','04/2024'],['Nicolas','VIDEAU','Banque de France','09/2024'],['Mohamed','BENAIDA','Hitachi','11/2024'],['Asmaa','EZZARROUKI','TheFork','12/2024'],
-    ['Azer','TROUDI','TF1','01/2025'],['Jawad','MOHAMMAD','FDJ','01/2025'],['Samantha','ROCCA','Dior','02/2025'],['Sania','MOHIA','Almaviva Santé','02/2025'],['Julien','BROUSSE','Dior','02/2025'],['Damien','ALLAIN','Dior','02/2025'],['Wadii','BASMI','Carrefour','02/2025'],['Guillaume','CHAUSSERON','Rebin','03/2025'],['Wicem','MOKNI','Neobrain','03/2025'],['Alexandre','HISBOE','Sanofi','04/2025'],['Abdelhafid','HAFIDI','Saint-Gobain','05/2025'],['Rudy','CATOIRE','Almaviva Santé','05/2025'],["Cellé","N'DIAYE",'Almaviva Santé','05/2025'],['Hedi','MELLEKH','LegalPlace','06/2025'],['Amani','JERBI','Accor','06/2025'],['Evan','SENDE','Accor','07/2025'],['Amine','BENSLIMANE','Manufactures de Mode','07/2025'],['Lyes','HAMRANI','BNP ITG','09/2025'],['Farouk','EL HAMDI','BNP ITG','09/2025'],['Mohamed','CHAROUEL','TF1','09/2025'],['Haja','RALITERA','TF1','09/2025'],['Arezki','SID ALI','Accor','09/2025'],['Franky','KING PHET','TheFork','03/2025'],['Valentyna','IVANOVA','TheFork','03/2025'],['Jean-Charles','FAUCHET','Accor','06/2025'],['Rime','ALIOUA','TF1','07/2025'],['Yann','BELUZZI','TheFork','08/2025'],['Chea','UNG','KaOra Partners','09/2025'],['Amine','SAHRAOUI','Gecina','2025'],['Vincent','KERESZTES','Accor','10/2025'],['Jean-Georges','GIBON','Banque de France','12/2025'],['Mohsan','BUTT','Saint-Gobain','2025'],
-    ['Ajmirulla','BUSGEETH','Accor','01/2026'],['Pascal','ORFILA','Compagnie des Alpes','01/2026'],['Hajar','EL OUAHABI','Accor','03/2026'],['Kévin','ARBOUIN','DNUM','2026'],['Jérémy','CHANTEPERDRIX','Sanofi','04/2026'],['Théo','DIMEGLIO','Sanofi','05/2026'],['Pierre-Henri','MARTINON','TheFork','09/2026'],['Wladimir','COUCHI','TF1','2026'],['Yasmine','LARISSA YE','Almaviva Santé','2026']
+    ['Azer','TROUDI','TF1','01/2025'],['Jawad','MOHAMMAD','FDJ','01/2025'],['Samantha','ROCCA','Dior','02/2025'],['Sania','MOHIA','Almaviva Santé','02/2025'],['Julien','BROUSSE','Dior','02/2025'],['Damien','ALLAIN','Dior','02/2025'],['Wadii','BASMI','Carrefour','02/2025'],['Guillaume','CHAUSSERON','Rebin','03/2025'],['Wicem','MOKNI','Neobrain','03/2025'],['Franky','KING PHET','TheFork','03/2025'],['Valentyna','IVANOVA','TheFork','03/2025'],['Alexandre','HISBOE','Sanofi','04/2025'],['Abdelhafid','HAFIDI','Saint-Gobain','05/2025'],['Rudy','CATOIRE','Almaviva Santé','05/2025'],["Cellé","N'DIAYE",'Almaviva Santé','05/2025'],['Hedi','MELLEKH','LegalPlace','06/2025'],['Amani','JERBI','Accor','06/2025'],['Jean-Charles','FAUCHET','Accor','06/2025'],['Evan','SENDE','Accor','07/2025'],['Amine','BENSLIMANE','Manufactures de Mode','07/2025'],['Rime','ALIOUA','TF1','07/2025'],['Yann','BELUZZI','TheFork','08/2025'],['Lyes','HAMRANI','BNP ITG','09/2025'],['Farouk','EL HAMDI','BNP ITG','09/2025'],['Mohamed','CHAROUEL','TF1','09/2025'],['Haja','RALITERA','TF1','09/2025'],['Arezki','SID ALI','Accor','09/2025'],['Chea','UNG','KaOra Partners','09/2025'],['Vincent','KERESZTES','Accor','10/2025'],['Jean-Georges','GIBON','Banque de France','12/2025'],['Amine','SAHRAOUI','Gecina','2025'],['Mohsan','BUTT','Saint-Gobain','2025'],
+    ['Ajmirulla','BUSGEETH','Accor','01/2026'],['Pascal','ORFILA','Compagnie des Alpes','01/2026'],['Hajar','EL OUAHABI','Accor','03/2026'],['Jérémy','CHANTEPERDRIX','Sanofi','04/2026'],['Théo','DIMEGLIO','Sanofi','05/2026'],['Pierre-Henri','MARTINON','TheFork','09/2026'],['Kévin','ARBOUIN','DNUM','2026'],['Wladimir','COUCHI','TF1','2026'],['Yasmine','LARISSA YE','Almaviva Santé','2026']
   ];
   var FULL_NAMES=false; // true = noms complets
-  var M=['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
-  var R=D.map(function(a){var p=a[3].split('/'),y=p.length>1?p[1]:p[0];
-    return {n:FULL_NAMES?a[0]+' '+a[1]:a[0]+' '+a[1].charAt(0)+'.',c:a[2],y:y,w:p.length>1?M[+p[0]-1]+' '+y:'courant '+y}}).reverse();
+  var MONTHS={fr:['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'],en:['Jan.','Feb.','Mar.','Apr.','May','Jun.','Jul.','Aug.','Sep.','Oct.','Nov.','Dec.']};
+  var T={fr:{all:'Tous',year:'courant'},en:{all:'All',year:'during'}};
+  var root=document.documentElement;
+  // tri du plus récent au plus ancien ; une date sans mois passe en fin d'année
+  var R=D.map(function(a,i){var p=a[3].split('/'),y=+(p.length>1?p[1]:p[0]),m=p.length>1?+p[0]:0;
+    return {n:FULL_NAMES?a[0]+' '+a[1]:a[0]+' '+a[1].charAt(0)+'.',c:a[2],y:String(y),m:m,k:y*100+m,i:i}})
+    .sort(function(a,b){return b.k-a.k||b.i-a.i});
   var dlg=document.getElementById('rec'),rl=document.getElementById('rl'),yrs=document.getElementById('yrs'),cur='all';
-  ['all','2026','2025','2024','2023','2022'].forEach(function(y){
+  function L(){return root.lang==='en'?'en':'fr'}
+  function when(r){return r.m===0?T[L()].year+' '+r.y:MONTHS[L()][r.m-1]+' '+r.y}
+  function years(){yrs.innerHTML='';['all','2026','2025','2024','2023','2022'].forEach(function(y){
     var n=y==='all'?R.length:R.filter(function(r){return r.y===y}).length,b=document.createElement('button');
-    b.className='yb'+(y==='all'?' on':'');b.textContent=(y==='all'?'Tous':y)+' · '+n;
-    b.onclick=function(){cur=y;[].forEach.call(yrs.children,function(x){x.classList.toggle('on',x===b)});draw()};yrs.appendChild(b);
-  });
+    b.className='yb'+(y===cur?' on':'');b.textContent=(y==='all'?T[L()].all:y)+' · '+n;
+    b.onclick=function(){cur=y;years();draw()};yrs.appendChild(b)})}
   function draw(){rl.innerHTML='';R.filter(function(r){return cur==='all'||r.y===cur}).forEach(function(r){
     var d=document.createElement('div');d.className='r';d.innerHTML='<b></b><em></em><span></span>';
-    d.children[0].textContent=r.n;d.children[1].textContent=r.c;d.children[2].textContent=r.w;rl.appendChild(d)})}
-  draw();
-  document.getElementById('openRec').onclick=function(){dlg.showModal()};
+    d.children[0].textContent=r.n;d.children[1].textContent=r.c;d.children[2].textContent=when(r);rl.appendChild(d)})}
+  function openRec(e){if(e)e.preventDefault();years();draw();dlg.showModal()}
+  [].forEach.call(document.querySelectorAll('.open-rec'),function(b){b.addEventListener('click',openRec)});
   document.getElementById('closeRec').onclick=function(){dlg.close()};
   dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+  if(location.hash==='#recrutements'||location.hash==='#hires')openRec();
 
-  var root=document.documentElement;
+  // langue
+  var lb=document.querySelectorAll('.lang button');
+  function setLang(l){root.lang=l;[].forEach.call(lb,function(b){b.setAttribute('aria-pressed',b.dataset.lang===l)});
+    try{localStorage.setItem('cs-lang',l)}catch(e){}
+    if(dlg.open){years();draw()}}
+  [].forEach.call(lb,function(b){b.onclick=function(){setLang(b.dataset.lang)}});
+  setLang(L());
+
+  // thème
   try{var s=localStorage.getItem('cs-theme');if(s)root.dataset.theme=s}catch(e){}
   document.getElementById('theme').onclick=function(){
-    var dark=root.dataset.theme==='dark';
-    root.dataset.theme=dark?'light':'dark';try{localStorage.setItem('cs-theme',root.dataset.theme)}catch(e){}
+    root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';
+    try{localStorage.setItem('cs-theme',root.dataset.theme)}catch(e){}
   };
 })();
 </script>
