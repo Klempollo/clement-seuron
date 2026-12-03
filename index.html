@@ -52,13 +52,24 @@ aside{background:var(--side);padding:30px 24px;display:flex;flex-direction:colum
 .contact a{display:flex;align-items:center;gap:9px;padding:4px 0;font-weight:500;word-break:break-all;transition:color .15s}
 .contact a[href]:hover{color:var(--spote)}
 .contact svg{width:15px;height:15px;flex:none;color:var(--mute)}
-.nums{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.num{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 11px}
-.num b{display:block;font-weight:800;font-size:24px;line-height:1;letter-spacing:-.02em;white-space:nowrap}
-.num span{display:block;font-size:11px;color:var(--mute);line-height:1.3;margin-top:4px}
-button.num{font:inherit;color:inherit;text-align:left;cursor:pointer;transition:border-color .15s}
-button.num:hover{border-color:var(--upfast)}
-button.num u{color:var(--upfast);text-decoration:none;font-weight:600}
+.nums{display:grid;gap:8px}
+.num{display:grid;grid-template-columns:62px 1fr;align-items:center;gap:10px;width:100%;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.num b{font-weight:800;font-size:24px;line-height:1;letter-spacing:-.02em;white-space:nowrap}
+.num>span{font-size:11.5px;color:var(--mute);line-height:1.3}
+button.num{font:inherit;color:inherit;text-align:left;cursor:pointer;box-shadow:0 1px 2px rgba(20,16,31,.06);transition:border-color .15s,box-shadow .15s,transform .15s}
+button.num:hover{border-color:var(--upfast);box-shadow:0 4px 14px rgba(37,99,235,.14);transform:translateY(-1px)}
+button.num:active{transform:none;box-shadow:none}
+button.num u{display:block;margin-top:2px;color:var(--upfast);text-decoration:none;font-weight:600}
+button.num u i{display:inline-block;font-style:normal;transition:transform .15s}
+button.num:hover u i{transform:translateX(3px)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:9px}
+.kpis>*{border:1px solid var(--line);border-radius:10px;padding:7px 9px;background:var(--paper);text-align:left;font:inherit;color:inherit}
+.kpis b{display:block;font-weight:800;font-size:18px;line-height:1.1;letter-spacing:-.02em;white-space:nowrap;color:var(--ink)}
+.kpis span{display:block;font-size:11px;color:var(--mute);line-height:1.25;margin-top:2px}
+.kpis button{cursor:pointer;transition:border-color .15s,box-shadow .15s,transform .15s}
+.kpis button:hover{border-color:var(--upfast);box-shadow:0 4px 14px rgba(37,99,235,.14);transform:translateY(-1px)}
+.kpis button span{color:var(--upfast);font-weight:600}
+:focus-visible{outline:2px solid var(--upfast);outline-offset:2px}
 .lvl{display:grid;gap:5px}
 .lvl div{display:flex;justify-content:space-between;gap:8px;font-size:12.5px}
 .lvl div b{font-weight:700;white-space:nowrap}
@@ -117,12 +128,17 @@ li b{color:var(--ink);font-weight:700}
 .steps b{font-weight:700}
 .steps span{color:var(--mute);white-space:nowrap}
 .links{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.lk{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:5px 10px;border-radius:9px;border:1px solid var(--line);background:var(--paper);transition:border-color .15s,transform .15s}
-.lk:hover{border-color:var(--c,var(--ink));transform:translateY(-1px)}
+.lk{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:6px 12px;border-radius:9px;border:1px solid var(--line);background:var(--paper);cursor:pointer;box-shadow:0 1px 2px rgba(20,16,31,.08);transition:border-color .15s,box-shadow .15s,transform .15s,filter .15s}
+.lk:hover{border-color:var(--c,var(--ink));box-shadow:0 5px 14px rgba(20,16,31,.14);transform:translateY(-1px)}
+.lk:active{transform:none;box-shadow:0 1px 2px rgba(20,16,31,.08)}
+.lk.dark:hover,.lk.blue:hover{filter:brightness(1.12)}
+.lk i{font-style:normal;display:inline-block;transition:transform .15s}
+.lk:hover i{transform:translateX(3px)}
 .lk svg{width:14px;height:14px}
 .lk.dark{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .lk.blue{background:var(--upfast);color:#fff;border-color:var(--upfast)}
-.stack{margin-top:10px;border:1px solid var(--line);border-radius:4px;padding:9px 11px;background:var(--side)}
+.stack{margin-top:10px;border:1px solid var(--line);border-radius:4px;padding:7px 11px;background:var(--side);font-size:12px;line-height:1.5;color:var(--ink2)}
+.stack b{color:var(--ink);font-weight:700}
 .stack .t{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:5px}
 .stack .r2{display:grid;grid-template-columns:118px 1fr;gap:10px;font-size:12px;padding:2px 0}
 .stack .r2 b{font-weight:600;color:var(--ink)}
@@ -156,7 +172,7 @@ dialog::backdrop{background:rgba(20,16,31,.55);backdrop-filter:blur(4px)}
   .contact a{font-size:11.5px;word-break:normal;overflow-wrap:anywhere;gap:7px}
   main{padding:24px 18px}
   .pills{grid-template-columns:1fr}
-  .stack .r2{grid-template-columns:1fr;gap:0;padding:3px 0}
+  .kpis{grid-template-columns:repeat(2,1fr)}
   .photo{width:92px;border-radius:18px}
   .top{gap:14px;align-items:flex-start}
   h1{font-size:30px}
@@ -178,14 +194,16 @@ dialog::backdrop{background:rgba(20,16,31,.55);backdrop-filter:blur(4px)}
   .bar,dialog{display:none!important}
   .sheet{max-width:none;width:210mm;height:297mm;box-shadow:none;border-radius:0;grid-template-columns:60mm 1fr}
   aside{padding:7mm 5.5mm;gap:3.4mm}
-  main{padding:8mm 7.5mm 5mm}
+  main{padding:7mm 7.5mm 4mm}
   .photo{width:30mm;border-radius:14px}.top{gap:5mm}
   h1{font-size:28px}.title{font-size:12.5px;margin-top:5px}.pitch{font-size:10px;margin-top:3mm}
   .pills{margin-top:2.5mm;gap:2mm}.pills div{padding:1.5mm 2.5mm}.pills b{font-size:9.6px}.pills span{font-size:8.6px}
-  .sec{margin-top:3.5mm}.job{padding:2.4mm 0;grid-template-columns:36px 1fr;gap:10px}.logo{width:36px;height:36px;border-radius:10px}
+  .sec{margin-top:3mm}.job{padding:2mm 0;grid-template-columns:36px 1fr;gap:10px}.logo{width:36px;height:36px;border-radius:10px}
   .jh h3{font-size:14px}.role{font-size:10.5px}.ctx,.when,.steps div,.clients{font-size:9.4px}
-  .stack{padding:1.8mm 2.5mm;margin-top:2mm}.stack .r2{font-size:8.9px;grid-template-columns:24mm 1fr;padding:0}.stack .t{font-size:8.4px;margin-bottom:1mm}
-  .num b{font-size:17px}.num{padding:6px 8px}.num span,.tags span,.edu span{font-size:8.6px}.lvl div,.edu b,.langs div{font-size:9.4px}
+  .stack{padding:1.5mm 2.5mm;margin-top:2mm;font-size:8.8px;line-height:1.4}
+  .kpis{gap:1.6mm;margin-top:1.8mm}.kpis>*{padding:1.2mm 2mm;border-radius:7px}.kpis b{font-size:13px}.kpis span{font-size:8.2px;margin-top:0}
+  .lk,button.num,.kpis button{box-shadow:none!important}
+  .num b{font-size:17px}.num{padding:6px 8px;grid-template-columns:13mm 1fr;gap:6px}.num>span,.tags span,.edu span{font-size:8.6px}.lvl div,.edu b,.langs div{font-size:9.4px}
   .tags span{padding:1px 6px}.lk{padding:2px 7px;font-size:9px}.lk svg{width:11px;height:11px}
   ul{gap:1px;margin-top:3px}.links{margin-top:5px}.foot{margin-top:2mm;padding-top:2mm}
   .seek{padding:2mm 2.5mm}.seek p{font-size:9.2px}
@@ -225,9 +243,7 @@ dialog::backdrop{background:rgba(20,16,31,.55);backdrop-filter:blur(4px)}
     <div>
       <div class="h"><span class="fr">En chiffres</span><span class="en">Key figures</span></div>
       <div class="nums">
-        <button class="num open-rec" aria-haspopup="dialog"><b>65</b><span><span class="fr">recrutements signés · <u>voir la liste</u></span><span class="en">hires signed · <u>see the list</u></span></span></button>
-        <div class="num"><b class="fr">3,9 M€</b><b class="en">€3.9M</b><span><span class="fr">de CA généré en 2025</span><span class="en">revenue generated in 2025</span></span></div>
-        <div class="num"><b>27</b><span><span class="fr">entreprises clientes</span><span class="en">client companies</span></span></div>
+        <button class="num open-rec" aria-haspopup="dialog"><b>65</b><span><span class="fr">recrutements tech et produit signés <u>Voir la liste <i>→</i></u></span><span class="en">tech and product hires signed <u>See the list <i>→</i></u></span></span></button>
         <div class="num"><b>499</b><span><span class="fr">utilisateurs Spote en 2 mois de communication</span><span class="en">Spote users in 2 months of marketing</span></span></div>
       </div>
     </div>
@@ -318,15 +334,10 @@ dialog::backdrop{background:rgba(20,16,31,.55);backdrop-filter:blur(4px)}
           <div class="links" style="--c:var(--spote)">
             <a class="lk dark" href="https://apps.apple.com/fr/app/spote-o%C3%B9-sortir-entre-amis/id6761768878" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.97.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.77 1.1 1.68 2.34 2.87 2.3 1.15-.05 1.59-.75 2.98-.75 1.39 0 1.78.75 3 .72 1.24-.02 2.02-1.12 2.78-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.43-3.68zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.38-.59.68-1.1 1.77-.96 2.81 1.02.08 2.06-.52 2.69-1.3z"/></svg>App Store</a>
             <a class="lk dark" href="https://play.google.com/store/apps/details?id=com.spote.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1zm11.3 11.3 2.4 2.4-11.5 6.6 9.1-9zm3.6-3.6 2.9 1.7c.8.5.8 1.6 0 2.1l-2.9 1.7-2.6-2.6 2.6-2.9zM5.8 1.9l11.5 6.6-2.4 2.4-9.1-9z"/></svg>Google Play</a>
-            <a class="lk" href="https://app.spote.co" target="_blank" rel="noopener"><span class="fr">Essayer sur le web ↗</span><span class="en">Try it on the web ↗</span></a>
+            <a class="lk" href="https://app.spote.co" target="_blank" rel="noopener"><span class="fr">Essayer sur le web <i>↗</i></span><span class="en">Try it on the web <i>↗</i></span></a>
           </div>
-          <div class="stack">
-            <div class="t"><span class="fr">Environnement technique</span><span class="en">Tech stack</span></div>
-            <div class="r2"><b>Mobile &amp; web</b><span class="fr">React Native, Expo (EAS Build, mises à jour OTA), TypeScript, React Native Web</span><span class="en">React Native, Expo (EAS Build, OTA updates), TypeScript, React Native Web</span></div>
-            <div class="r2"><b class="fr">Back-end &amp; données</b><b class="en">Back end &amp; data</b><span class="fr">Supabase sur AWS (Francfort) : PostgreSQL, RLS, RPC, Realtime, Storage, Auth Apple et Google, 12 Edge Functions (Deno)</span><span class="en">Supabase on AWS (Frankfurt): PostgreSQL, RLS, RPC, Realtime, Storage, Apple &amp; Google Auth, 12 Edge Functions (Deno)</span></div>
-            <div class="r2"><b>APIs &amp; services</b><span class="fr">Google Places et Maps, Apple Maps, Ticketmaster, OpenAgenda, notifications push Expo</span><span class="en">Google Places &amp; Maps, Apple Maps, Ticketmaster, OpenAgenda, Expo push notifications</span></div>
-            <div class="r2"><b class="fr">Qualité &amp; mesure</b><b class="en">Quality &amp; analytics</b><span class="fr">Jest, PGlite (tests SQL), ESLint, GitHub Actions, Sentry, Aptabase</span><span class="en">Jest, PGlite (SQL tests), ESLint, GitHub Actions, Sentry, Aptabase</span></div>
-            <div class="r2"><b class="fr">IA &amp; outils</b><b class="en">AI &amp; tooling</b><span class="fr">Claude Code et MCP (développement, tests et revue de sécurité), GitHub, Hostinger</span><span class="en">Claude Code &amp; MCP (development, testing, security review), GitHub, Hostinger</span></div>
+          <div class="stack fr"><b>Stack :</b> React Native, Expo (EAS Build, mises à jour OTA), TypeScript, React Native Web · Supabase sur AWS (Francfort) : PostgreSQL, RLS, RPC, Realtime, Storage, Auth Apple et Google, 12 Edge Functions (Deno) · Google Places et Maps, Apple Maps, Ticketmaster, OpenAgenda, notifications push Expo · Jest, PGlite (tests SQL), ESLint, GitHub Actions, Sentry, Aptabase · Claude Code et MCP (développement, tests et revue de sécurité), GitHub, Hostinger</div>
+          <div class="stack en"><b>Stack:</b> React Native, Expo (EAS Build, OTA updates), TypeScript, React Native Web · Supabase on AWS (Frankfurt): PostgreSQL, RLS, RPC, Realtime, Storage, Apple &amp; Google Auth, 12 Edge Functions (Deno) · Google Places &amp; Maps, Apple Maps, Ticketmaster, OpenAgenda, Expo push notifications · Jest, PGlite (SQL tests), ESLint, GitHub Actions, Sentry, Aptabase · Claude Code &amp; MCP (development, testing, security review), GitHub, Hostinger</div>
           </div>
         </div>
       </div>
@@ -343,22 +354,26 @@ dialog::backdrop{background:rgba(20,16,31,.55);backdrop-filter:blur(4px)}
             <div><b class="fr">Référent Talent Acquisition IT</b><b class="en">Lead Talent Acquisition IT</b><span>2024 → 2026</span></div>
             <div><b class="fr">Tech Recruiter, en alternance</b><b class="en">Tech Recruiter, work-study</b><span>2022 → 2024</span></div>
           </div>
+          <div class="kpis">
+            <button class="open-rec" aria-haspopup="dialog"><b>65</b><span class="fr">recrutements · voir <i>→</i></span><span class="en">hires · see <i>→</i></span></button>
+            <div><b class="fr">4,3 M€</b><b class="en">€4.3M</b><span class="fr">de CA généré en 2025</span><span class="en">revenue in 2025</span></div>
+            <div><b>32</b><span class="fr">recrutements en 2025</span><span class="en">hires in 2025</span></div>
+            <div><b>27</b><span class="fr">entreprises clientes</span><span class="en">client companies</span></div>
+          </div>
           <ul class="fr">
             <li><b>Accompagnement stratégique des clients</b> (CTO, DSI, directions produit) : <b>définition des besoins techniques et produit</b>, cadrage des postes, calibrage des profils et conseil sur le marché.</li>
-            <li><b>65 recrutements</b> signés, dont 32 en 2025, et <b>3,9 M€ de CA</b> généré en 2025.</li>
             <li>Recrutement de profils <b>tech et produit jusqu'au B- et C-level</b> : CTO, Head of, Engineering Manager, Tech Lead, Architecte, Product Owner.</li>
             <li>Grands comptes développés par les candidats placés : <b>12 recrutements chez TF1 et Dior</b>, comptes Accor, Sanofi, Saint-Gobain.</li>
             <li>Formation et intégration des nouvelles recrues, masterclass tech internes, objectifs KPI et reporting de l'équipe, administration de BoondManager, fiches méthode IA.</li>
           </ul>
           <ul class="en">
             <li><b>Strategic advisory for clients</b> (CTOs, CIOs, product leaders): <b>defining technical and product needs</b>, scoping roles, calibrating profiles and advising on the market.</li>
-            <li><b>65 hires</b> signed, 32 of them in 2025, and <b>€3.9M in revenue</b> generated in 2025.</li>
             <li>Hiring of <b>tech and product profiles up to B- and C-level</b>: CTO, Head of, Engineering Manager, Tech Lead, Architect, Product Owner.</li>
             <li>Key accounts grown through placed candidates: <b>12 hires at TF1 and Dior</b>, plus Accor, Sanofi and Saint-Gobain.</li>
             <li>Trained and onboarded new recruiters, ran internal tech masterclasses, set team KPIs and reporting, administered BoondManager, wrote AI playbooks.</li>
           </ul>
           <div class="links" style="--c:var(--upfast)">
-            <a class="lk blue open-rec" href="https://klempollo.github.io/clement-seuron/#recrutements"><span class="fr">Voir les 65 profils recrutés →</span><span class="en">See all 65 hires →</span></a>
+            <a class="lk blue open-rec" href="https://klempollo.github.io/clement-seuron/#recrutements"><span class="fr">Voir les 65 profils recrutés <i>→</i></span><span class="en">See all 65 hires <i>→</i></span></a>
           </div>
           <div class="clients"><b class="fr">Clients :</b><b class="en">Clients:</b> TF1 · Dior · Sanofi · BNP Paribas · Accor · Saint-Gobain · Carrefour · FDJ · Betclic · Kering · TheFork · Banque de France · Gecina…</div>
         </div>
